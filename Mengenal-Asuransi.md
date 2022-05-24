@@ -46,9 +46,12 @@ Dari semua fungsi di atas, dapat dibuat kesimpulan bahwa tujuan utama perusahaan
 
 # Premi Asuransi Jiwa
 
-## UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 29
 
-Premi adalah sejumlah uang yang ditetapkan oleh perusahaan asuransi atau perusahaan reasuransi dan disetujui oleh pemegang polis untuk dibayarkan berdasarkan perjanjian asuransi atau perjanjian reasuransi, atau sejumlah uang yang ditetapkan berdasarkan ketentuan peraturan perundangundangan yang mendasari program asuransi wajib untuk memperoleh manfaat.
+## Definisi Premi
+
+Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 29, Premi adalah sejumlah uang yang ditetapkan oleh perusahaan asuransi atau perusahaan reasuransi dan disetujui oleh pemegang polis untuk dibayarkan berdasarkan perjanjian asuransi atau perjanjian reasuransi, atau sejumlah uang yang ditetapkan berdasarkan ketentuan peraturan perundangundangan yang mendasari program asuransi wajib untuk memperoleh manfaat.
+
+## Pertimbangan Penetapan Premi Asuransi Jiwa
 
 Pertimbangan dalam penetapan Asuransi Jiwa diatur dalam POJK Nomor 23 tahun 2015 tentang Produk Asuransi dan Pemasaran Produk Asuransi Pasal 26 ayat 3, yaitu paling sedikit sebagai berikut:
 
@@ -60,4 +63,12 @@ Pertimbangan dalam penetapan Asuransi Jiwa diatur dalam POJK Nomor 23 tahun 2015
 
 Terdapat tiga faktor utama yang digunakan dalam menerapkan tarif premi asuransi jiwa yaitu tabel mortalita, tingkat bunga, dan biaya (Darmawi, 2006:75).
 
+## Premi Neto
 
+Premi neto merupakan premi yang tidak mempertimbangkan faktor biaya _(loading expenses)_. Menurut Sudarto (1976:57) dalam perhitungan premi neto, biaya belum diperhitungkan sehingga hanya memakai dua macam asumsi saja, yaitu tingkat kematian dan tingkat bunga.
+
+## Premi Bruto
+
+Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang dipergunakan adalah perkiraan tingkat mortalita, tingkat bunga dan tingkat biaya. Premi neto ditambah _loading expenses_ akan menghasilkan premi bruto. Jumlah premi bruto merupakan jumlah yang sesungguhnya dibayar oleh pemegang polis. Oleh karena itu, formula dapat dituliskan menjadi:
+
+![Capture](https://user-images.githubusercontent.com/69102360/170010647-df5fe702-2ad8-4199-96ff-66f39bb0def6.JPG)
