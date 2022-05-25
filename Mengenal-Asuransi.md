@@ -1,6 +1,6 @@
 # Pendahuluan
 
-Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, Asuransi adalah perjanjian antara dua pihak, yaitu perusahaan asuransi dan pemegang polis, yang menjadi dasar bagi penerimaan premi oleh perusahaan asuransi sebagai imbalan untuk:
+Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, asuransi adalah perjanjian antara dua pihak, yaitu perusahaan asuransi dan pemegang polis, yang menjadi dasar bagi penerimaan premi oleh perusahaan asuransi sebagai imbalan untuk:
 
 1. memberikan penggantian kepada tertanggung atau pemegang polis karena kerugian, kerusakan, biaya yang timbul, kehilangan keuntungan, atau tanggung jawab hukum kepada pihak ketiga yang mungkin diderita tertanggung atau pemegang polis karena terjadinya suatu peristiwa yang tidak pasti; atau
 
@@ -8,13 +8,9 @@ Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, Asuransi 
 
 # Definisi Asuransi Jiwa
 
-## UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 6
+Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 6, usaha asuransi jiwa adalah usaha yang menyelenggarakan jasa penanggulangan risiko yang memberikan pembayaran kepada pemegang polis, Tertanggung, atau pihak lain yang berhak dalam hal Tertanggung meninggal dunia atau tetap hidup, atau pembayaran lain kepada pemegang polis, Tertanggung, atau pihak lain yang berhak pada waktu tertentu yang diatur dalam perjanjian, yang besarnya telah ditetapkan dan/ atau didasarkan pada hasil pengelolaan dana.
 
-Usaha asuransi jiwa adalah usaha yang menyelenggarakan jasa penanggulangan risiko yang memberikan pembayaran kepada pemegang polis, Tertanggung, atau pihak lain yang berhak dalam hal Tertanggung meninggal dunia atau tetap hidup, atau pembayaran lain kepada pemegang polis, Tertanggung, atau pihak lain yang berhak pada waktu tertentu yang diatur dalam perjanjian, yang besarnya telah ditetapkan dan/ atau didasarkan pada hasil pengelolaan dana.
-
-## Abbas Salim (2007:25-26)
-
-Asuransi jiwa adalah asuransi yang bertujuan menanggung orang terhadap kerugian finansial tak terduga yang disebabkan karena meninggalnya terlalu cepat atau hidup yang terlalu lama. Adapun risiko yang dihadapi dalam asuransi jiwa yaitu:
+Menurut Abbas Salim (2007:25-26), asuransi jiwa adalah asuransi yang bertujuan menanggung orang terhadap kerugian finansial tak terduga yang disebabkan karena meninggalnya terlalu cepat atau hidup yang terlalu lama. Adapun risiko yang dihadapi dalam asuransi jiwa yaitu:
 
 1. Risiko kematian;
 
