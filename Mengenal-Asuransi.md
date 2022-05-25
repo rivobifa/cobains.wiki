@@ -70,11 +70,7 @@ Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang diperguna
 
 ***
 
-# Catatan
-
-Artikel ini dibuat berdasarkan data yang terbatas. Namun, tetap relevan dengan topik yang bersumber baik dari dalam negeri maupun luar negeri.
-
-## Daftar Pustaka
+# Daftar Pustaka
 
 [1] Futami, Takashi. 1993. _Matematika Asuransi Jiwa Bagian I_. Tokyo: Incorporated Foundation Oriental Life Insurance Cultural Development Center.
 
