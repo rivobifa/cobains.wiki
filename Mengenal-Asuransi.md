@@ -6,8 +6,6 @@ Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, Asuransi 
 
 2. memberikan pembayaran yang didasarkan pada meninggalnya tertanggung atau pembayaran yang didasarkan pada hidupnya tertanggung dengan manfaat yang besarnya telah ditetapkan dan/atau didasarkan pada hasil pengelolaan dana.
 
-***
-
 # Definisi Asuransi Jiwa
 
 ## UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 6
@@ -22,8 +20,6 @@ Asuransi jiwa adalah asuransi yang bertujuan menanggung orang terhadap kerugian 
 
 2. Hidup seseorang yang terlalu lama.
 
-***
-
 # Fungsi Asuransi Jiwa
 
 Menurut Abbas Salim (2007:39), Asuransi jiwa memiliki beberapa fungsi, di antaranya yaitu:
@@ -36,8 +32,6 @@ ditanggung sendiri akan terlalu berat maka lebih baik dipindahkan kepada perusah
 3. Dari sudut _employment_ (pekerjaan), perusahaan asuransi memberi bantuan kepada publik, yaitu memberi kesempatan bekerja pada buruh-buruh/ pegawai-pegawai untuk memperoleh _income_ guna kelangsungan hidup mereka sehari-hari. Dari semua fungsi di atas, dapat dibuat kesimpulan bahwa tujuan utama perusahaan asuransi jiwa adalah untuk meningkatkan kesejahteraan sosial masyarakat dan menaikan kesejahteraan ekonomi.
 
 Dari semua fungsi di atas, dapat dibuat kesimpulan bahwa tujuan utama perusahaan asuransi jiwa adalah untuk meningkatkan kesejahteraan sosial masyarakat dan menaikan kesejahteraan ekonomi.
-
-***
 
 # Premi Asuransi Jiwa
 
