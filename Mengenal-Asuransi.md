@@ -76,4 +76,4 @@ Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang diperguna
 
 [5] Sudarto, J. 1976. Dasar - Dasar Ilmu Pasti Asuransi Jiwa. Jakarta: BUMIPUTERA 1912.
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Premi+Bruto=Premi+Neto%2BBiaya
+[f1]: https://latex.codecogs.com/svg.image?\textup{Premi&space;Bruto&space;=&space;Premi&space;Neto&space;&plus;&space;Biaya}&space;
