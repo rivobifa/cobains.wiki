@@ -1,4 +1,4 @@
-# Definisi Asuransi
+# Pendahuluan
 
 Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, Asuransi adalah perjanjian antara dua pihak, yaitu perusahaan asuransi dan pemegang polis, yang menjadi dasar bagi penerimaan premi oleh perusahaan asuransi sebagai imbalan untuk:
 
