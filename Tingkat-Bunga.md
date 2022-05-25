@@ -62,14 +62,12 @@ Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya ata
 [4] Vaaler dan Daniel 2009. Mathematical Interest Theory Second Edition. USA: The Mathematical Association of America
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=P=P_0%2BiP_0
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=P_n=P_0%2BniP_0
-[f3]: http://chart.apis.google.com/chart?cht=tx&chf=bg,s,FFFF00&chl=P_n=P_0(1%2Bni)
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=P_1=P_0(1%2Bi)
-[f5]: http://chart.apis.google.com/chart?cht=tx&chl=P_2=P_1(1%2Bi)
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=P_2=P_0(1%2Bi)(1%2Bi)
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=P_2=P_0(1%2Bi)^2
-[f8]: http://chart.apis.google.com/chart?cht=tx&chf=bg,s,FFFF00&chl=P_t=P_0(1%2Bi)^t
-[f9]: http://chart.apis.google.com/chart?cht=tx&chf=bg,s,FFFF00&chl=v=\frac{1}{1%2Bi}
-[f10]: http://chart.apis.google.com/chart?cht=tx&chl=𝛿=\lim_{m\to0}i^m
-[f11]: http://chart.apis.google.com/chart?cht=tx&chf=bg,s,FFFF00&chl=𝛿=\ln(1%2Bi)
+[f1]:
+[f1]: 
+[f1]: 
+[f1]: 
+[f1]: 
+[f1]: 
+[f1]: 
+[f1]: 
+[f1]: 
