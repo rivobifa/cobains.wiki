@@ -35,7 +35,7 @@ fungsi dinotasikan dengan 𝑛|𝑚𝑞𝑥 dan dapat diformulasikan dengan <br 
 
 # Daftar Pustaka
 
-[1] Futami, Takashi. 1993. Matematika Asuransi Jiwa Bagian I. Tokyo: Incorporated Foundation Oriental Life Insurance Cultural Development Center.
+[1] Futami, Takashi. 1993. _Matematika Asuransi Jiwa Bagian I_. Tokyo: Incorporated Foundation Oriental Life Insurance Cultural Development Center.
 
 [2] Jordan, C.W. 1991. Society of Actuaries’ Textbook on Life Contingencies Second Edition. Chicago: The Society of Actuaries.
 
@@ -68,10 +68,3 @@ fungsi dinotasikan dengan 𝑛|𝑚𝑞𝑥 dan dapat diformulasikan dengan <br 
 [f26]: https://latex.codecogs.com/svg.image?_{n|}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;1}}{l_x}
 [f27]: https://latex.codecogs.com/svg.image?(x&plus;n)<...\leq(x&plus;n&plus;m)
 [f28]: https://latex.codecogs.com/svg.image?_{n|m}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;m}}{l_x}
-
-
-
-
-
-
-
