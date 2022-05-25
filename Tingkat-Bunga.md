@@ -6,15 +6,15 @@ Tingkat bunga yang diasumsikan merupakan tingkat bunga yang dijanjikan oleh peru
 
 # Bunga Tunggal
 
-Menurut Laksono (2004:191) bunga tunggal adalah perhitungan bunga yang dilakukan hanya berdasarkan pada pokok investasi. Jika 𝑃<sub>0</sub> menyatakan besarnya pinjaman atau modal awal (pokok) dan 𝑖 adalah tingkat bunga setahun, pada akhir tahun besarnya bunga adalah 𝑖𝑃<sub>0</sub> dan besarnya pokok dengan bunganya pada akhir tahun menjadi
+Menurut Laksono (2004:191) bunga tunggal adalah perhitungan bunga yang dilakukan hanya berdasarkan pada pokok investasi. Jika ![f1] menyatakan besarnya pinjaman atau modal awal (pokok) dan ![f2] adalah tingkat bunga setahun, pada akhir tahun besarnya bunga adalah ![f3] dan besarnya pokok dengan bunganya pada akhir tahun menjadi
 
-![f1]
+![f4]
 
-Karena termasuk bunga tunggal, bunga tersebut tidak menghasilkan bunga. Banyaknya bunga pada akhir tahun ke-n menjadi 𝑛𝑖𝑃. Jumlah pokok dengan bunganya pada akhir tahun ke-𝑛 dinotasikan dengan 𝑃<sub>𝑛</sub> dan dapat diformulasikan dengan
+Karena termasuk bunga tunggal, bunga tersebut tidak menghasilkan bunga. Banyaknya bunga pada akhir tahun ke-![f5] menjadi ![f6]. Jumlah pokok dengan bunganya pada akhir tahun ke-![f5] dinotasikan dengan ![f7] dan dapat diformulasikan dengan
 
-![f2]
+![f8]
 
-![f3]
+![f9]
 
 # Bunga Majemuk
 
@@ -22,32 +22,32 @@ Kata “majemuk” mengacu pada proses bunga yang diinvestasikan kembali untuk m
 
 Berdasarkan bunga tunggal maka pada akhir tahun pertama jumlah pokok dengan bunganya dapat ditulis sebagai
 
-![f4]
+![f10]
 
 Jumlah tersebut merupakan pokok pada akhir tahun ke-2 sehingga jumlah
-pada akhir tahun ke-2 adalah 𝑃<sub>1</sub> + 𝑖𝑃<sub>1</sub>, kemudian dapat disederhanakan dengan
+pada akhir tahun ke-2 adalah ![f11], kemudian dapat disederhanakan dengan
 
-![f5]
+![f12]
 
-![f6]
+![f13]
 
-![f7]
+![f14]
 
 Jumlah pada akhir tahun ke-2 akan menjadi pokok untuk akhir tahun ke-3,
-dan seterusnya. Jumlah pokok dengan bunganya pada akhir tahun ke-𝑡
-dinotasikan dengan 𝑃<sub>𝑡</sub> dan dapat diformulasikan dengan
+dan seterusnya. Jumlah pokok dengan bunganya pada akhir tahun ke-![f15]
+dinotasikan dengan ![f16] dan dapat diformulasikan dengan
 
-![f8]
+![f17]
 
-Besaran (1 + 𝑖) sering disebut sebagai faktor akumulasi karena mengakumulasikan investasi pada awal periode menjadi jumlah akumulasi pada akhir periode. Oleh karena itu, pada bunga majemuk dapat diformulasikan suatu faktor diskonto sebagai berikut
+Besaran ![f18] sering disebut sebagai faktor akumulasi karena mengakumulasikan investasi pada awal periode menjadi jumlah akumulasi pada akhir periode. Oleh karena itu, pada bunga majemuk dapat diformulasikan suatu faktor diskonto sebagai berikut
 
-![f9]
+![f19]
 
 Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya atau terus menerus disebut sebagai _force of interest_. Ini akan mereferensikan bunga kontinue. Menurut Vaaler (2009:52) _force of interest_ dinotasikan dengan 𝛿 dan dapat diformulasikan dengan
 
-![f10]
+![f20]
 
-![f11]
+![f21]
 
 ***
 
@@ -62,14 +62,24 @@ Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya ata
 [4] Vaaler dan Daniel 2009. Mathematical Interest Theory Second Edition. USA: The Mathematical Association of America
 
 
-[f1]: https://latex.codecogs.com/svg.image?P=P_0&plus;iP_0
-[f2]: https://latex.codecogs.com/svg.image?P_n=P_0&plus;niP_0
-[f3]: https://latex.codecogs.com/svg.image?P_n=P_0(1&plus;ni)
-[f4]: https://latex.codecogs.com/svg.image?P_1=P_0(1&plus;i)
-[f5]: https://latex.codecogs.com/svg.image?P_2=P_1(1&plus;i)
-[f6]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)(1&plus;i)
-[f7]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)^2
-[f8]: https://latex.codecogs.com/svg.image?P_t=P_0(1&plus;i)^t
-[f9]: https://latex.codecogs.com/svg.image?v=\frac{1}{1&plus;i}&space;
-[f10]: https://latex.codecogs.com/svg.image?\delta=\displaystyle&space;\lim_{m&space;\to&space;\infty}i^m
-[f11]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
+[f1]: https://latex.codecogs.com/svg.image?P_0
+[f2]: https://latex.codecogs.com/svg.image?i
+[f3]: https://latex.codecogs.com/svg.image?iP_0
+[f4]: https://latex.codecogs.com/svg.image?P=P_0&plus;iP_0
+[f5]: https://latex.codecogs.com/svg.image?n
+[f6]: https://latex.codecogs.com/svg.image?niP
+[f7]: https://latex.codecogs.com/svg.image?P_n
+[f8]: https://latex.codecogs.com/svg.image?P_n=P_0&plus;niP_0
+[f9]: https://latex.codecogs.com/svg.image?P_n=P_0(1&plus;ni)
+[f10]: https://latex.codecogs.com/svg.image?P_1=P_0(1&plus;i)
+[f11]: https://latex.codecogs.com/svg.image?P_1&plus;iP_1
+[f12]: https://latex.codecogs.com/svg.image?P_2=P_1(1&plus;i)
+[f13]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)(1&plus;i)
+[f14]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)^2
+[f15]: https://latex.codecogs.com/svg.image?t
+[f16]: https://latex.codecogs.com/svg.image?P_t
+[f17]: https://latex.codecogs.com/svg.image?P_t=P_0(1&plus;i)^t
+[f18]: https://latex.codecogs.com/svg.image?(1&plus;i)
+[f19]: https://latex.codecogs.com/svg.image?v=\frac{1}{1&plus;i}&space;
+[f20]: https://latex.codecogs.com/svg.image?\delta=\displaystyle&space;\lim_{m&space;\to&space;\infty}i^m
+[f21]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
