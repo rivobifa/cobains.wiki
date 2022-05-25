@@ -6,7 +6,7 @@ Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 1, asuransi 
 
 2. memberikan pembayaran yang didasarkan pada meninggalnya tertanggung atau pembayaran yang didasarkan pada hidupnya tertanggung dengan manfaat yang besarnya telah ditetapkan dan/atau didasarkan pada hasil pengelolaan dana.
 
-# Definisi Asuransi Jiwa
+# Asuransi Jiwa
 
 Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 6, usaha asuransi jiwa adalah usaha yang menyelenggarakan jasa penanggulangan risiko yang memberikan pembayaran kepada pemegang polis, Tertanggung, atau pihak lain yang berhak dalam hal Tertanggung meninggal dunia atau tetap hidup, atau pembayaran lain kepada pemegang polis, Tertanggung, atau pihak lain yang berhak pada waktu tertentu yang diatur dalam perjanjian, yang besarnya telah ditetapkan dan/ atau didasarkan pada hasil pengelolaan dana.
 
@@ -16,7 +16,7 @@ Menurut Abbas Salim (2007:25-26), asuransi jiwa adalah asuransi yang bertujuan m
 
 2. Hidup seseorang yang terlalu lama.
 
-# Fungsi Asuransi Jiwa
+## Fungsi Asuransi Jiwa
 
 Menurut Abbas Salim (2007:39), Asuransi jiwa memiliki beberapa fungsi, di antaranya yaitu:
 
@@ -29,14 +29,11 @@ ditanggung sendiri akan terlalu berat maka lebih baik dipindahkan kepada perusah
 
 Dari semua fungsi di atas, dapat dibuat kesimpulan bahwa tujuan utama perusahaan asuransi jiwa adalah untuk meningkatkan kesejahteraan sosial masyarakat dan menaikan kesejahteraan ekonomi.
 
-# Premi Asuransi Jiwa
-
-
-## Definisi Premi
+## Premi Asuransi Jiwa
 
 Menurut UU RI No. 40 tahun 2014 tentang Perasuransian, Pasal 1 ayat 29, Premi adalah sejumlah uang yang ditetapkan oleh perusahaan asuransi atau perusahaan reasuransi dan disetujui oleh pemegang polis untuk dibayarkan berdasarkan perjanjian asuransi atau perjanjian reasuransi, atau sejumlah uang yang ditetapkan berdasarkan ketentuan peraturan perundangundangan yang mendasari program asuransi wajib untuk memperoleh manfaat.
 
-## Pertimbangan Penetapan Premi Asuransi Jiwa
+### Pertimbangan Penetapan Premi Asuransi Jiwa
 
 Pertimbangan dalam penetapan Asuransi Jiwa diatur dalam POJK Nomor 23 tahun 2015 tentang Produk Asuransi dan Pemasaran Produk Asuransi Pasal 26 ayat 3, yaitu paling sedikit sebagai berikut:
 
@@ -48,11 +45,11 @@ Pertimbangan dalam penetapan Asuransi Jiwa diatur dalam POJK Nomor 23 tahun 2015
 
 Terdapat tiga faktor utama yang digunakan dalam menerapkan tarif premi asuransi jiwa yaitu tabel mortalita, tingkat bunga, dan biaya (Darmawi, 2006:75).
 
-## Premi Neto
+### Premi Neto
 
 Premi neto merupakan premi yang tidak mempertimbangkan faktor biaya _(loading expenses)_. Menurut Sudarto (1976:57) dalam perhitungan premi neto, biaya belum diperhitungkan sehingga hanya memakai dua macam asumsi saja, yaitu tingkat kematian dan tingkat bunga.
 
-## Premi Bruto
+### Premi Bruto
 
 Futami (1993:69) menyatakan bahwa perhitungan untuk _gross_ premi yang dipergunakan adalah perkiraan tingkat mortalita, tingkat bunga dan tingkat biaya. Premi neto ditambah _loading expenses_ akan menghasilkan premi bruto. Jumlah premi bruto merupakan jumlah yang sesungguhnya dibayar oleh pemegang polis. Oleh karena itu, formula dapat dituliskan menjadi:
 
