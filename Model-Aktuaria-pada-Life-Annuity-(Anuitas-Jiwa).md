@@ -38,11 +38,11 @@ Ketika pembayaran ![f1] dimulai pada awal periode, anuitas disebut sebagai _whol
 
 # _Temporary Life Annuity_ (Anuitas Jiwa Berjangka)
 
-Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yang dimulai pada akhir tahun dan terbatas pada jangka waktu tertentu. Anuitas seperti ini disebut sebagai _temporary life annuity_ dan dinotasikan dengan ![f15] . _Temporary life annuity_ merupakan _whole life annuity_ yang jangka waktu pembayarannya tidak dilakukan sepanjang hidup, melainkan terbatas pada jangka waktu tertentu. Oleh karena itu formula _temporary life annuity_ mirip seperti formula pada _whole life annuity_, hanya saja batas periode pembayaran dari tak hingga diubah menjadi ![f16] sehingga ![f15] dan dapat ditulis sebagai
+Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yang dimulai pada akhir tahun dan terbatas pada jangka waktu tertentu. Anuitas seperti ini disebut sebagai _temporary life annuity_ dan dinotasikan dengan ![f15] . _Temporary life annuity_ merupakan [_whole life annuity_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) yang jangka waktu pembayarannya tidak dilakukan sepanjang hidup, melainkan terbatas pada jangka waktu tertentu. Oleh karena itu formula _temporary life annuity_ mirip seperti formula pada [_whole life annuity_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup), hanya saja batas periode pembayaran dari tak hingga diubah menjadi ![f16] sehingga ![f15] dan dapat ditulis sebagai
 
 ![f17]
 
-Dengan menggunakan langkah yang sama dengan _whole life annuity_ serta penggunaan komutasi pada formula (2.10) dan (2.11) maka ![f15] dapat diformulasikan dengan
+Dengan menggunakan langkah yang sama dengan [_whole life annuity_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) serta penggunaan [komutasi](https://github.com/anotherbeef/cobains/wiki/Komutasi) maka ![f15] dapat diformulasikan dengan
 
 ![f18]
 
