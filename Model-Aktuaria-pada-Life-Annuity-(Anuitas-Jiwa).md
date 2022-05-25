@@ -6,9 +6,23 @@ Berdasarkan lama pembayaran, anuitas dapat dibagi menjadi pembayaran secara terb
 
 # _Whole Life Annuity_ (Anuitas Jiwa Seumur Hidup)
 
+Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun yang dimulai pada akhir tahun jika peserta hidup dan berlanjut sepanjang hidupnya hingga ia meninggal. Anuitas seperti ini disebut sebagai _whole life annuity_, dinotasikan dengan 𝑎𝑥 dan dapat ditulis sebagai
+
+Dengan melihat kembali formula (2.6) maka diperoleh
+
+Perhitungan aritmatika menjadi kurang efisien jika dikerjakan secara langsung. Oleh karena itu, akan digunakan komutasi untuk menyederhanakan perhitungan dan memudahkan dalam proses tabulasi. Dalam hal ini, akan didefinisikan
+
+Selanjutnya, 𝑎𝑥 dapat diformulasikan dengan
+
+Ketika pembayaran 𝑎𝑥 dimulai pada awal periode, anuitas disebut sebagai whole life annuity due yang dinotasikan dengan 𝑎̈𝑥. Perbedaan antara 𝑎𝑥 dengan 𝑎̈𝑥 hanya terletak pada waktu awal pembayaran dimana 𝑎𝑥 dimulai dari 𝑡 = 1, sedangkan 𝑎̈𝑥 dimulai dari 𝑡 = 0. Oleh karena itu 𝑎̈𝑥 dapat diformulasikan dengan
 
 # _Temporary Life Annuity_ (Anuitas Jiwa Berjangka)
 
+Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yang dimulai pada akhir tahun dan terbatas pada jangka waktu tertentu. Anuitas seperti ini disebut sebagai _temporary life annuity_ dan dinotasikan dengan 𝑎𝑥:𝑛|. _Temporary life annuity_ merupakan _whole life annuity_ yang jangka waktu pembayarannya tidak dilakukan sepanjang hidup, melainkan terbatas pada jangka waktu tertentu. Oleh karena itu formula _temporary life annuity_ mirip seperti formula pada _whole life annuity_, hanya saja batas periode pembayaran dari tak hingga diubah menjadi 𝑛 sehingga 𝑎𝑥:𝑛| dan dapat ditulis sebagai
+
+Dengan menggunakan langkah yang sama dengan _whole life annuity_ serta penggunaan komutasi pada formula (2.10) dan (2.11) maka 𝑎𝑥:𝑛| dapat diformulasikan dengan
+
+Ketika pembayaran 𝑎𝑥:𝑛| dimulai pada awal periode, anuitas disebut sebagai _temporary life annuity_ due yang dinotasikan dengan 𝑎̈ 𝑥:𝑛| . Perbedaan antara 𝑎𝑥:𝑛| dengan 𝑎̈ 𝑥:𝑛| hanya terletak pada waktu awal pembayaran dimana 𝑎𝑥:𝑛| dimulai dari 𝑡 = 1, sedangkan 𝑎̈ 𝑥:𝑛| dimulai dari 𝑡 = 0. Oleh karena itu 𝑎̈ 𝑥:𝑛| dapat diformulasikan dengan
 
 ***
 
@@ -16,6 +30,21 @@ Berdasarkan lama pembayaran, anuitas dapat dibagi menjadi pembayaran secara terb
 
 [1] Bowers, N.L., et al. 1997. Actuarial Mathematics. USA: The Society of Actuaries
 
+
+[f1]: https://latex.codecogs.com/svg.image?a_x
+[f2]: https://latex.codecogs.com/svg.image?a_x=vp_x&plus;v^2\tfrac{}{}_2p_x&plus;v^3\tfrac{}{}_3p_x&plus;...
+[f3]: https://latex.codecogs.com/svg.image?a_x=\sum_{t=1}^{w-x-1}v^t\tfrac{}{}_tp_x
+[f4]: https://latex.codecogs.com/svg.image?a_x=\sum_{t=1}^{w-x-1}v^t\frac{l_{x&plus;t}}{l_x}
+[f5]: https://latex.codecogs.com/svg.image?D_x=v^xl_x
+[f6]: https://latex.codecogs.com/svg.image?N_x=\sum_{t=0}^{w-x-1}D_x&plus;t
+[f7]: https://latex.codecogs.com/svg.image?a_x=\sum_{t=1}^{w-x-1}\frac{v^{x&plus;t}}{v^x}\frac{l_{x&plus;t}}{l_x}
+[f8]: https://latex.codecogs.com/svg.image?a_x=\frac{1}{v^xl_x}\sum_{t=1}^{w-x-1}v^{x&plus;t}l_{x&plus;t}
+[f9]: https://latex.codecogs.com/svg.image?a_x=\frac{1}{D_x}\sum_{t=1}^{w-x-1}D_{x&plus;t}
+[f10]: https://latex.codecogs.com/svg.image?a_x=\frac{N_{x&plus;1}}{D_x}
+[f11]: https://latex.codecogs.com/svg.image?\ddot{a}_x
+[f12]: https://latex.codecogs.com/svg.image?t=1
+[f13]: https://latex.codecogs.com/svg.image?t=0
+[f14]: https://latex.codecogs.com/svg.image?\ddot{a}=\frac{N_x}{D_x}
 
 [f]: 
 [f]: 
