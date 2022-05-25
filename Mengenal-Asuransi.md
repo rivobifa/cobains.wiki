@@ -60,7 +60,7 @@ Premi neto merupakan premi yang tidak mempertimbangkan faktor biaya _(loading ex
 
 Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang dipergunakan adalah perkiraan tingkat mortalita, tingkat bunga dan tingkat biaya. Premi neto ditambah _loading expenses_ akan menghasilkan premi bruto. Jumlah premi bruto merupakan jumlah yang sesungguhnya dibayar oleh pemegang polis. Oleh karena itu, formula dapat dituliskan menjadi:
 
-![Capture](https://user-images.githubusercontent.com/69102360/170010647-df5fe702-2ad8-4199-96ff-66f39bb0def6.JPG)
+![f1]
 
 ***
 
@@ -75,3 +75,5 @@ Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang diperguna
 [4] Salim, Abbas. 2007. _Asuransi dan Manajemen Risiko_. Jakarta: Raja Grafindo Persada.
 
 [5] Sudarto, J. 1976. Dasar - Dasar Ilmu Pasti Asuransi Jiwa. Jakarta: BUMIPUTERA 1912.
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Premi+Bruto=Premi+Neto%2BBiaya
