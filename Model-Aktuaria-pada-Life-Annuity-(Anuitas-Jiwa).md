@@ -14,7 +14,7 @@ Berdasarkan lama pembayaran, anuitas dapat dibagi menjadi pembayaran secara terb
 
 # Daftar Pustaka
 
-[1]
+[1] Bowers, N.L., et al. 1997. Actuarial Mathematics. USA: The Society of Actuaries
 
 
 [f]: 
