@@ -10,13 +10,13 @@ Oleh karena itu, fungsi _survival_ ditabulasikan tiap nilai usia dalam tahun hin
 
 Dalam hal ini, Asosisasi Asuransi Jiwa Indonesia (AAJI) telah mempublikasikan tabel mortalita secara berkala sejak tahun 1993 dengan tabel mortalita yang terbaru adalah yang dipublikasikan tahun 2019 yaitu Tabel Mortalita IV. Dalam pengembangan tabel mortalita terdapat notasi yang dapat dijelaskan dalam tabel berikut.
 
-| Notasi | Penjelasan | Formula/ Sumber |
-| --- | --- | --- |
-| ![f1] | Usia | Berdasarkan pengamatan |
-| ![f2] | Probabilitas seseorang meninggal pada usia <br /> ![f6] tahun | Berdasarkan pengamatan, atau <br /> ![f7] |
-| ![f3] | Probabilitas seseorang hidup pada usia <br /> ![f6] tahun | ![f8] , atau <br /> ![f9] |
-| ![f4] | Jumlah orang yang hidup pada usia <br /> ![f6] tahun | ![f10] , atau <br /> ![f11]  |
-| ![f5] | Jumlah orang yang meninggal pada usia <br /> ![f6] tahun | ![f12] , atau <br /> ![f13] |
+| Notasi | Penjelasan                                                    | Formula/ Sumber                           |
+| ---    | ---                                                           | ---                                       |
+| ![f1]  | Usia                                                          | Berdasarkan pengamatan                    |
+| ![f2]  | Probabilitas seseorang meninggal pada usia <br /> ![f6] tahun | Berdasarkan pengamatan, atau <br /> ![f7] |
+| ![f3]  | Probabilitas seseorang hidup pada usia <br /> ![f6] tahun     | ![f8] , atau <br /> ![f9]                 |
+| ![f4]  | Jumlah orang yang hidup pada usia <br /> ![f6] tahun          | ![f10] , atau <br /> ![f11]               |
+| ![f5]  | Jumlah orang yang meninggal pada usia <br /> ![f6] tahun      | ![f12] , atau <br /> ![f13]               |
 
 # Probabilitas Hidup dan Mati
 
