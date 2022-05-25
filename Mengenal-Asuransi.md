@@ -58,7 +58,7 @@ Premi neto merupakan premi yang tidak mempertimbangkan faktor biaya _(loading ex
 
 ## Premi Bruto
 
-Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang dipergunakan adalah perkiraan tingkat mortalita, tingkat bunga dan tingkat biaya. Premi neto ditambah _loading expenses_ akan menghasilkan premi bruto. Jumlah premi bruto merupakan jumlah yang sesungguhnya dibayar oleh pemegang polis. Oleh karena itu, formula dapat dituliskan menjadi:
+Futami (1993:69) menyatakan bahwa perhitungan untuk _gross_ premi yang dipergunakan adalah perkiraan tingkat mortalita, tingkat bunga dan tingkat biaya. Premi neto ditambah _loading expenses_ akan menghasilkan premi bruto. Jumlah premi bruto merupakan jumlah yang sesungguhnya dibayar oleh pemegang polis. Oleh karena itu, formula dapat dituliskan menjadi:
 
 ![f1]
 
@@ -66,14 +66,15 @@ Futami (1993:69) menyatakan bahwa perhitungan untuk _gross _premi yang diperguna
 
 # Daftar Pustaka
 
-[1] Futami, Takashi. 1993. _Matematika Asuransi Jiwa Bagian I_. Tokyo: Incorporated Foundation Oriental Life Insurance Cultural Development Center.
+1. Futami, Takashi. 1993. _Matematika Asuransi Jiwa Bagian I_. Tokyo: Incorporated Foundation Oriental Life Insurance Cultural Development Center.
 
-[2] Otoritas Jasa Keuangan. 2015. _Peraturan Otoritas Jasa Keuangan Nomor 23/POJK.05/2015 tentang Produk Asuransi dan Pemasaran Produk Asuransi_. Direktur Hukum 1 Departemen Hukum. Jakarta
+2. Otoritas Jasa Keuangan. 2015. _Peraturan Otoritas Jasa Keuangan Nomor 23/POJK.05/2015 tentang Produk Asuransi dan Pemasaran Produk Asuransi_. Direktur Hukum 1 Departemen Hukum. Jakarta
 
-[3] Republik Indonesia. 2014. _Undang-Undang Nomor 40 Tahun 2014 tentang Perasuransian_. Sekretariat Negara. Jakarta.
+3. Republik Indonesia. 2014. _Undang-Undang Nomor 40 Tahun 2014 tentang Perasuransian_. Sekretariat Negara. Jakarta.
 
-[4] Salim, Abbas. 2007. _Asuransi dan Manajemen Risiko_. Jakarta: Raja Grafindo Persada.
+4. Salim, Abbas. 2007. _Asuransi dan Manajemen Risiko_. Jakarta: Raja Grafindo Persada.
 
-[5] Sudarto, J. 1976. Dasar - Dasar Ilmu Pasti Asuransi Jiwa. Jakarta: BUMIPUTERA 1912.
+5. Sudarto, J. 1976. Dasar - Dasar Ilmu Pasti Asuransi Jiwa. Jakarta: BUMIPUTERA 1912.
+
 
 [f1]: https://latex.codecogs.com/svg.image?\textup{Premi&space;Bruto&space;=&space;Premi&space;Neto&space;&plus;&space;Biaya}&space;
