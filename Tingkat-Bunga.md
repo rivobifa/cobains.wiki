@@ -62,12 +62,14 @@ Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya ata
 [4] Vaaler dan Daniel 2009. Mathematical Interest Theory Second Edition. USA: The Mathematical Association of America
 
 
-[f1]:
-[f1]: 
-[f1]: 
-[f1]: 
-[f1]: 
-[f1]: 
-[f1]: 
-[f1]: 
-[f1]: 
+[f1]: https://latex.codecogs.com/svg.image?P=P_0&plus;iP_0
+[f2]: https://latex.codecogs.com/svg.image?P_n=P_0&plus;niP_0
+[f3]: https://latex.codecogs.com/svg.image?P_n=P_0(1&plus;ni)
+[f4]: https://latex.codecogs.com/svg.image?P_1=P_0(1&plus;i)
+[f5]: https://latex.codecogs.com/svg.image?P_2=P_1(1&plus;i)
+[f6]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)(1&plus;i)
+[f7]: https://latex.codecogs.com/svg.image?P_2=P_0(1&plus;i)^2
+[f8]: https://latex.codecogs.com/svg.image?P_t=P_0(1&plus;i)^t
+[f9]: https://latex.codecogs.com/svg.image?v=\frac{1}{1&plus;i}&space;
+[f10]: https://latex.codecogs.com/svg.image?\delta=\displaystyle&space;\lim_{m&space;\to&space;\infty}i^m
+[f11]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
