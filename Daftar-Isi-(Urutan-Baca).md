@@ -1,5 +1,7 @@
 # Daftar Isi
 
+Berikut merupakan urutan dalam mempelajari aktuaria asuransi jiwa.
+
 1. [Mengenal Asuransi](https://github.com/anotherbeef/cobains/wiki/Mengenal-Asuransi)
 
 2. [Tingkat  Bunga](https://github.com/anotherbeef/cobains/wiki/Tingkat-Bunga)
