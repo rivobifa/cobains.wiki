@@ -32,13 +32,13 @@ Selanjutnya, ![f1] dapat diformulasikan dengan
 
 ![f10]
 
-Ketika pembayaran ![f1] dimulai pada awal periode, anuitas disebut sebagai _whole life annuity due_ yang dinotasikan dengan ![f11]. Perbedaan antara ![f1] dengan ![f11] hanya terletak pada waktu awal pembayaran dimana ![f1] dimulai dari ![f12], sedangkan ![f11] dimulai dari ![f13]. Oleh karena itu ![f11] dapat diformulasikan dengan
+Ketika pembayaran ![f1] dimulai pada awal periode, anuitas disebut sebagai _whole life annuity due_ yang dinotasikan dengan ![f11] . Perbedaan antara ![f1] dengan ![f11] hanya terletak pada waktu awal pembayaran dimana ![f1] dimulai dari ![f12] , sedangkan ![f11] dimulai dari ![f13] . Oleh karena itu ![f11] dapat diformulasikan dengan
 
 ![f14]
 
 # _Temporary Life Annuity_ (Anuitas Jiwa Berjangka)
 
-Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yang dimulai pada akhir tahun dan terbatas pada jangka waktu tertentu. Anuitas seperti ini disebut sebagai _temporary life annuity_ dan dinotasikan dengan ![f15]. _Temporary life annuity_ merupakan _whole life annuity_ yang jangka waktu pembayarannya tidak dilakukan sepanjang hidup, melainkan terbatas pada jangka waktu tertentu. Oleh karena itu formula _temporary life annuity_ mirip seperti formula pada _whole life annuity_, hanya saja batas periode pembayaran dari tak hingga diubah menjadi ![f16] sehingga ![f15] dan dapat ditulis sebagai
+Sebuah _life annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yang dimulai pada akhir tahun dan terbatas pada jangka waktu tertentu. Anuitas seperti ini disebut sebagai _temporary life annuity_ dan dinotasikan dengan ![f15] . _Temporary life annuity_ merupakan _whole life annuity_ yang jangka waktu pembayarannya tidak dilakukan sepanjang hidup, melainkan terbatas pada jangka waktu tertentu. Oleh karena itu formula _temporary life annuity_ mirip seperti formula pada _whole life annuity_, hanya saja batas periode pembayaran dari tak hingga diubah menjadi ![f16] sehingga ![f15] dan dapat ditulis sebagai
 
 ![f17]
 
@@ -48,7 +48,7 @@ Dengan menggunakan langkah yang sama dengan _whole life annuity_ serta penggunaa
 
 ![f19]
 
-Ketika pembayaran ![f15] dimulai pada awal periode, anuitas disebut sebagai _temporary life annuity due_ yang dinotasikan dengan ![f20]. Perbedaan antara ![f15] dengan ![f20] hanya terletak pada waktu awal pembayaran dimana ![f15] dimulai dari ![f12], sedangkan ![f20] dimulai dari ![f13]. Oleh karena itu ![f20] dapat diformulasikan dengan
+Ketika pembayaran ![f15] dimulai pada awal periode, anuitas disebut sebagai _temporary life annuity due_ yang dinotasikan dengan ![f20] . Perbedaan antara ![f15] dengan ![f20] hanya terletak pada waktu awal pembayaran dimana ![f15] dimulai dari ![f12] , sedangkan ![f20] dimulai dari ![f13] . Oleh karena itu ![f20] dapat diformulasikan dengan
 
 ![f21]
 
