@@ -28,7 +28,7 @@ Pada tahap ini dilakukan perancangan desain _(interface)_ dari aplikasi _website
 
 ### _Coding_
 
-Proses _coding_ tidak dapat ditampilkan dalam dokumentasi penelitian ini dikarenakan efisiensi penulisan. Namun, dokumentasi program tetap dapat diakses oleh publik pada laman https://github.com/anotherbeef/cobains .
+Proses _coding_ tidak dapat ditampilkan dalam dokumentasi ini dikarenakan efisiensi penulisan. Namun, dokumentasi program tetap dapat diakses oleh publik pada laman https://github.com/anotherbeef/cobains .
 
 ### _Testing_
 
@@ -53,7 +53,7 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 
 *Radix (k) = 100,000 orang.
 
-#### Deskripsi Hasil Penelitian dengan Perhitungan Manual yang Dibantu dengan _Protoype_ Microsoft Excel
+#### Deskripsi Hasil dengan Perhitungan Manual yang Dibantu dengan _Protoype_ Microsoft Excel
 
 | Jenis Produk           | Premi Cicilan Neto _(default)_ | Premi Tunggal Neto | Jumlah Manfaat |
 | ---                    | ---                            | ---                | ---            |
@@ -62,7 +62,7 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 | _Whole Life Insurance_ | Rp100,000                      | Rp459,138.84       | 3,886,085.91   |
 | _Endowment Insurance_  | Rp100,000                      | Rp459,138.84       | 704,823.62     |
 
-#### Deskripsi Hasil Penelitian dengan Penerapan pada _Prototype_ Aplikasi _Website_
+#### Deskripsi Hasil dengan Penerapan pada _Prototype_ Aplikasi _Website_
 
 1. Kunjungi laman https://cobains.id/
 2. _Click_ menu [Kalkulator Asuransi](https://cobains.id/kalkulator-asuransi)
