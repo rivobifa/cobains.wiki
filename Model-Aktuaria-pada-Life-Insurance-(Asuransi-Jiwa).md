@@ -127,11 +127,21 @@ Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merup
 
 Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan ![f46] . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, 𝐴𝑥:𝑛| dapat ditulis sebagai
 
+![f47]
+
 Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f46] dapat diformulasikan dengan
+
+![f48]
+
+![f49]
 
 Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f50] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
 
+!f[51]
+
 Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f52] dan dapat diformulasikan dengan
+
+![f53]
 
 ## _Endowment Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
 
