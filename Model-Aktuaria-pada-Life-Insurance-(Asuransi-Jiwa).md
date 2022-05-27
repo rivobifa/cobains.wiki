@@ -26,7 +26,9 @@ Formula tersebut merupakan bentuk _net single premium_ atau premi yang dibayar s
 
 Dalam bisnis asuransi yang berjalan, peserta juga dapat membayar premi dengan cicilan per tahun yang dilakukan di awal periode. Cicilan menjadi kurang tepat apabila dilakukan di akhir periode. Hal tersebut dikarenakan premi menjadi salah satu syarat perjanjian pertanggungan dapat berjalan sehingga premi yang belum dibayarkan (dibayar setelah pertanggungan berjalan) akan mengganggu persayaratan tersebut dan berkemungkinan menimbulkan dispute di tengah jalannya pertanggungan. Oleh karena itu, konsep cicilan per tahun akan mengkombinasi antara _APV_ dari _life insurance_ dengan _life annuity due_.
 
-Dalam hal ini, proses perhitungan cicilan dari premi neto _pure endowment_ akan menggunakan formula ![f9] dan formula [_temporary life annuity due_ (![f63])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) . Premi neto _pure endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] dan dapat diformulasikan dengan
+Dalam hal ini, proses perhitungan cicilan dari premi neto _pure endowment_ akan menggunakan formula [_Actuary Present Value (APV)_ dari _Pure Endowment_ (![f9])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#actuary-present-value-apv-dari-pure-endowment) dan formula [_Temporary Life Annuity Due_ (![f63])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) .
+
+Premi neto _pure endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] dan dapat diformulasikan dengan
 
 ![f12]
 
