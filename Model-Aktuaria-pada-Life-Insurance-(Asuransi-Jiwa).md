@@ -125,23 +125,23 @@ Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merup
 
 ## _Endowment Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
-Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan 𝐴𝑥:𝑛| . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, 𝐴𝑥:𝑛| dapat ditulis sebagai
+Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan ![f46] . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, 𝐴𝑥:𝑛| dapat ditulis sebagai
 
-Dalam hal ini, digunakan komutasi yang ada pada formula (2.10), (2.19), dan (2.20) sehingga 𝐴𝑥:𝑛| dapat diformulasikan dengan
+Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f46] dapat diformulasikan dengan
 
-Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan 𝑃𝑥:𝑛| Dalam hal ini, proses perhitungan akan menggunakan formula (2.33) dan (2.15) sehingga dapat diformulasikan dengan
+Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f50] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
 
-Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan m𝑃𝑥:𝑛| dan dapat diformulasikan dengan
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f52] dan dapat diformulasikan dengan
 
 ## _Endowment Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
 
-Nilai sekarang _Endowment Insurance_ yang dibayar segera saat kematian terjadi dinotasikan dengan 𝐴𝑥:𝑛| . Dickson (2009:89) menyatakan bahwa terdapat ekspresi yang mirip antara _Endowment Insurance_ yang pembayarannya dilakukan segera dengan pembayaran yang dilakukan pada akhir tahun kematian sehingga 𝐴𝑥:𝑛| dapat diperoleh dengan
+Nilai sekarang _Endowment Insurance_ yang dibayar segera saat kematian terjadi dinotasikan dengan ![f54] . Dickson (2009:89) menyatakan bahwa terdapat ekspresi yang mirip antara _Endowment Insurance_ yang pembayarannya dilakukan segera dengan pembayaran yang dilakukan pada akhir tahun kematian sehingga ![f54] dapat diperoleh dengan
 
-Dengan melihat kembali formula (2.24) maka 𝐴𝑥:𝑛| dapat diformulasikan dengan
+Dengan melihat kembali formula ![f26] maka ![f54] dapat diformulasikan dengan
 
-Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan P𝑥:𝑛| Dalam hal ini, proses perhitungan akan menggunakan formula (2.36) dan (2.15) sehingga dapat diformulasikan dengan
+Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f57] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
 
-Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan mP𝑥:𝑛| dan dapat diformulasikan dengan
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f59] dan dapat diformulasikan dengan
 
 ***
 
