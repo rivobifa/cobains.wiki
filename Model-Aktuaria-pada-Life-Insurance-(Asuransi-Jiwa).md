@@ -85,7 +85,7 @@ Polis asuransi seumur hidup menyatakan bahwa klaim kematian akan dibayar kapan s
 
 ## _Whole Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
-Dalam hal tabel mortalita merupakan gambaran probabilitas kematian suatu daerah maka batas jangka waktu akan diperpanjang sampai akhir tabel mortalita, dengan kata lain asumsi seseorang hidup paling lama adalah hingga usia pada akhir tabel mortalita. Hal tersebut akan menyebabkan nilai ![f2] pada formula _Term Life Insurance_ menjadi ![f4] sehingga tercipta _Whole Life Insurance_. Nilai sekarang _Whole Life Insurance_ dengan pembayaran dilakukan pada akhir tahun kematian dinotasikan dengan ![f32] dan dapat ditulis dengan
+Dalam hal tabel mortalita merupakan gambaran probabilitas kematian suatu daerah maka batas jangka waktu akan diperpanjang sampai akhir tabel mortalita, dengan kata lain asumsi seseorang hidup paling lama adalah hingga usia pada akhir tabel mortalita. Hal tersebut akan menyebabkan nilai ![f2] pada formula [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) menjadi ![f4] sehingga tercipta _Whole Life Insurance_. Nilai sekarang _Whole Life Insurance_ dengan pembayaran dilakukan pada akhir tahun kematian dinotasikan dengan ![f32] dan dapat ditulis dengan
 
 ![f33]
 
@@ -121,11 +121,27 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 
 # _Endowment Insurance_ (Asuransi Dwiguna)
 
-Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merupakan gabungan dari asuransi _Pure Endowment_ dan asuransi berjangka yang berarti dalam maupun saat berakhirnya masa pertanggungan kepada pemegang polis, baik meninggal maupun bertahan hidup akan dibayar uang pertanggungan. Kontrak asuransi _endowment_ menyediakan manfaat pasti, apakah tertanggung masih hidup sampai habis kontrak ataukah ia meninggal sebelum itu (Morton, 1995:57).
+Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merupakan gabungan dari asuransi [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) dan [asuransi berjangka](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang berarti dalam maupun saat berakhirnya masa pertanggungan kepada pemegang polis, baik meninggal maupun bertahan hidup akan dibayar uang pertanggungan. Kontrak asuransi _endowment_ menyediakan manfaat pasti, apakah tertanggung masih hidup sampai habis kontrak ataukah ia meninggal sebelum itu (Morton, 1995:57).
 
 ## _Endowment Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
+Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan 𝐴𝑥:𝑛| . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, 𝐴𝑥:𝑛| dapat ditulis sebagai
+
+Dalam hal ini, digunakan komutasi yang ada pada formula (2.10), (2.19), dan (2.20) sehingga 𝐴𝑥:𝑛| dapat diformulasikan dengan
+
+Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan 𝑃𝑥:𝑛| Dalam hal ini, proses perhitungan akan menggunakan formula (2.33) dan (2.15) sehingga dapat diformulasikan dengan
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan m𝑃𝑥:𝑛| dan dapat diformulasikan dengan
+
 ## _Endowment Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
+
+Nilai sekarang _Endowment Insurance_ yang dibayar segera saat kematian terjadi dinotasikan dengan 𝐴𝑥:𝑛| . Dickson (2009:89) menyatakan bahwa terdapat ekspresi yang mirip antara _Endowment Insurance_ yang pembayarannya dilakukan segera dengan pembayaran yang dilakukan pada akhir tahun kematian sehingga 𝐴𝑥:𝑛| dapat diperoleh dengan
+
+Dengan melihat kembali formula (2.24) maka 𝐴𝑥:𝑛| dapat diformulasikan dengan
+
+Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan P𝑥:𝑛| Dalam hal ini, proses perhitungan akan menggunakan formula (2.36) dan (2.15) sehingga dapat diformulasikan dengan
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan mP𝑥:𝑛| dan dapat diformulasikan dengan
 
 ***
 
