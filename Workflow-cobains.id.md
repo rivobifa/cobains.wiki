@@ -4,7 +4,7 @@ Pressman (2009:26) menggambarkan metode dalam pengembangan aplikasi _website_ se
 
 <img width="500" alt="Metode Pengembangan Aplikasi Website" src="https://user-images.githubusercontent.com/69102360/170718658-d0306438-6a4f-40e9-ba34-334a72d7bda9.png">
 
-(_Open new tab_ untuk melihat gambar lebih detail)
+(_Open new tab_ untuk melihat gambar lebih detail).
 
 Berikut merupakan penjelasan dari langkah-langkah pada gambar atau _flow process_ tersebut.
 
@@ -101,10 +101,12 @@ Berikut merupakan gambaran dari alur kerja sistem aplikasi _website_ [cobains.id
 
 <img width="500" alt="Workflow cobains.id" src="https://user-images.githubusercontent.com/69102360/170720607-6594e50e-0c79-4109-b2ea-ce44dac3762e.png">
 
-(_Open new tab_ untuk melihat gambar lebih detail)
+(_Open new tab_ untuk melihat gambar lebih detail).
 
 ***
 
 # Daftar Pustaka
 
 [1] [cobains.id | insurance tools and literature](https://cobains.id)
+
+[2] Pressman, Roger S, David Lowe. (2009). Web Engineering: A Practitioner's Approach. New York: Mcgraw-hill Companies, Inc.
