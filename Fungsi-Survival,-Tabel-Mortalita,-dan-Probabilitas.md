@@ -27,9 +27,7 @@ yang ada pada tabel mortalita seperti yang ada pada tabel notasi di atas. Formul
 
 2. Probabilitas seseorang berusia ![f1] akan mati dalam ![f17] tahun atau dengan kata lain mati pada rentang usia ![f18] dinotasikan dengan ![f19] dan dapat diformulasikan dengan <br /> <br /> ![f20]
 
-3. Probabilitas seseorang berusia ![f1] akan bertahan hidup dalam ![f17] tahun kemudian mati dalam ![f23] tahun atau dengan kata lain mati pada rentang usia ![f24] dinotasikan dengan ![f19] dan dapat
-diformulasikan dengan <br /> <br /> ![f25] <br /> <br /> ![f26] <br /> <br /> Apabila rentang kematian terjadi pada usia ![f27],
-fungsi dinotasikan dengan 𝑛|𝑚𝑞𝑥 dan dapat diformulasikan dengan <br /> <br /> ![f28]
+3. Probabilitas seseorang berusia ![f1] akan bertahan hidup dalam ![f17] tahun kemudian mati dalam ![f23] tahun atau dengan kata lain mati pada rentang usia ![f24] dinotasikan dengan ![f25] dan dapat diformulasikan dengan <br /> <br /> ![f26] <br /> <br /> ![f27] <br /> <br /> Apabila rentang kematian terjadi pada usia ![f28], fungsi dinotasikan dengan ![f29] dan dapat diformulasikan dengan <br /> <br /> ![f30]
 
 ***
 
@@ -64,7 +62,9 @@ fungsi dinotasikan dengan 𝑛|𝑚𝑞𝑥 dan dapat diformulasikan dengan <br 
 [f22]: https://latex.codecogs.com/svg.image?_nq_x=\left&space;(&space;\frac{l}{l_x}&space;\right&space;)\sum_{x}^{x&plus;n-1}d_x
 [f23]: https://latex.codecogs.com/svg.image?n&plus;1
 [f24]: https://latex.codecogs.com/svg.image?(x&plus;n)<...\leq(x&plus;n&plus;1)
-[f25]: https://latex.codecogs.com/svg.image?_{n|}q_x=\frac{d_{x&plus;n}}{l_x}
-[f26]: https://latex.codecogs.com/svg.image?_{n|}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;1}}{l_x}
-[f27]: https://latex.codecogs.com/svg.image?(x&plus;n)<...\leq(x&plus;n&plus;m)
-[f28]: https://latex.codecogs.com/svg.image?_{n|m}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;m}}{l_x}
+[f25]: https://latex.codecogs.com/svg.image?_{n|}q_x
+[f26]: https://latex.codecogs.com/svg.image?_{n|}q_x=\frac{d_{x&plus;n}}{l_x}
+[f27]: https://latex.codecogs.com/svg.image?_{n|}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;1}}{l_x}
+[f28]: https://latex.codecogs.com/svg.image?(x&plus;n)<...\leq(x&plus;n&plus;m)
+[f29]: https://latex.codecogs.com/svg.image?_{n|m}q_x
+[f30]: https://latex.codecogs.com/svg.image?_{n|m}q_x=\frac{l_{x&plus;n}-l_{x&plus;n&plus;m}}{l_x}
