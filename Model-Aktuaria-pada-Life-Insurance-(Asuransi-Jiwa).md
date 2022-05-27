@@ -22,7 +22,7 @@ Formula tersebut merupakan bentuk _net single premium_ atau premi yang dibayar s
 
 Dalam bisnis asuransi yang berjalan, peserta juga dapat membayar premi dengan cicilan per tahun yang dilakukan di awal periode. Cicilan menjadi kurang tepat apabila dilakukan di akhir periode. Hal tersebut dikarenakan premi menjadi salah satu syarat perjanjian pertanggungan dapat berjalan sehingga premi yang belum dibayarkan (dibayar setelah pertanggungan berjalan) akan mengganggu persayaratan tersebut dan berkemungkinan menimbulkan dispute di tengah jalannya pertanggungan. Oleh karena itu, konsep cicilan per tahun akan mengkombinasi antara _APV_ dari _life insurance_ dengan _life annuity due_.
 
-Premi neto _Pure Endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] . Dalam hal ini, proses perhitungan cicilan dari premi neto _Pure Endowment_ akan menggunakan formula ![f9] dan formula ![f61] sehingga dapat diformulasikan dengan
+Premi neto _Pure Endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] . Dalam hal ini, proses perhitungan cicilan dari premi neto _Pure Endowment_ akan menggunakan formula ![f9] dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan dengan
 
 ![f12]
 
@@ -56,7 +56,7 @@ Selanjutnya, ![f15] dapat diformulasikan dengan
 
 ![f21]
 
-Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f15] dan formula ![f61] sehingga dapat diformulasikan dengan
+Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f15] dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan dengan
 
 ![f23]
 
@@ -70,7 +70,7 @@ Pada kenyataannya peserta mungkin saja menginginkan pembayaran jumlah manfaat ti
 
 ![f27]
 
-Premi neto _Term Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f28] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f26] dan ![f61] sehingga dapat diformulasikan dengan
+Premi neto _Term Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f28] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f26] dan [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan dengan
 
 ![f29]
 
@@ -97,7 +97,7 @@ Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.
 
 ![f35]
 
-Premi neto _Whole Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f36]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f32] dan ![f77] sehingga dapat diformulasikan dengan
+Premi neto _Whole Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f36]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f32] dan [_Whole Life Annuity Due_ (![f77])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) sehingga dapat diformulasikan dengan
 
 ![f37]
 
@@ -111,7 +111,7 @@ Nilai sekarang _Whole Life Insurance_ yang dibayar segera saat kematian terjadi 
 
 ![f41]
 
-Premi neto _Whole Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f42]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f40] dan ![f77] sehingga dapat diformulasikan dengan
+Premi neto _Whole Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f42]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f40] dan [_Whole Life Annuity Due_ (![f77])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) sehingga dapat diformulasikan dengan
 
 ![f43]
 
@@ -125,7 +125,7 @@ Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merup
 
 ## _Endowment Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
-Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan ![f46] . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, 𝐴𝑥:𝑛| dapat ditulis sebagai
+Nilai sekarang dari _Endowment Insurance_ yang memberikan pembayaran sebesar 1 pada akhir tahun kematian dengan syarat peserta meninggal dalam ![f2] tahun atau masih hidup pada akhir tahun ke-![f2] dinotasikan dengan ![f46] . Produk tersebut merupakan kombinasi dari [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) yang memberikan manfaat jika peserta meninggal dan [_Pure Endowment_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#pure-endowment-endowment-murni) yang memberikan manfaat jika peserta masih hidup. Oleh karena itu, ![f46] dapat ditulis sebagai
 
 ![f47]
 
@@ -135,9 +135,9 @@ Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.
 
 ![f49]
 
-Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f50] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
+Premi neto _Endowment Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f50] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan dengan
 
-!f[51]
+![f51]
 
 Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f52] dan dapat diformulasikan dengan
 
@@ -153,7 +153,7 @@ Dengan melihat kembali formula ![f26] maka ![f54] dapat diformulasikan dengan
 
 ![f56]
 
-Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f57] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
+Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f57] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan dengan
 
 ![f58]
 
@@ -188,29 +188,29 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 [f6]: https://latex.codecogs.com/svg.image?_nE_x
 [f7]: https://latex.codecogs.com/svg.image?_nE_x=v^n\tfrac{}{}_np_x
 [f8]: https://latex.codecogs.com/svg.image?_nE_x=\frac{v^nl_{x&plus;n}}{l_x}
-[f9]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\&space;\&space;\&space;|}
-[f10]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\&space;\&space;\&space;|}=\frac{D_{x&plus;n}}{D_x}
-[f11]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\&space;\&space;|}
-[f12]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\&space;\&space;|}=\frac{A_{x:\overline{n|}}^{\&space;\&space;\&space;|}}{\ddot{a}_{x:\overline{n|}}}
-[f13]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\&space;\&space;|}
-[f14]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\&space;\&space;|}=\frac{A_{x:\overline{n|}}^{\&space;\&space;\&space;|}}{\ddot{a}_{x:\overline{m|}}}
-[f15]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}
-[f16]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=vq_x&plus;v^2\tfrac{}{}_{1|}q_x&plus;v^3\tfrac{}{}_{2|}q_x&plus;...&plus;v^n\tfrac{}{}_{n-1|}q_x
-[f17]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\sum_{t=0}^{n-1}v^{t&plus;1}\tfrac{}{}_{t|}q_x
-[f18]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{l_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{t&plus;1}d_{x&plus;t}
-[f19]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{v^xl_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{x&plus;t&plus;1}d_{x&plus;t}
-[f20]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{D_x}&space;\right&space;)\sum_{t=0}^{n-1}C_{x&plus;t}
-[f21]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\frac{M_x-M_{x&plus;n}}{D_x}
+[f9]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
+[f10]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}=\frac{D_{x&plus;n}}{D_x}
+[f11]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
+[f12]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}|}=\frac{A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}}{\ddot{a}_{x:\overline{n|}}}
+[f13]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
+[f14]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}|}=\frac{A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}}{\ddot{a}_{x:\overline{m|}}}
+[f15]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}
+[f16]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=vq_x&plus;v^2\tfrac{}{}_{1|}q_x&plus;v^3\tfrac{}{}_{2|}q_x&plus;...&plus;v^n\tfrac{}{}_{n-1|}q_x
+[f17]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=\sum_{t=0}^{n-1}v^{t&plus;1}\tfrac{}{}_{t|}q_x
+[f18]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=\left&space;(&space;\frac{1}{l_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{t&plus;1}d_{x&plus;t}
+[f19]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=\left&space;(&space;\frac{1}{v^xl_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{x&plus;t&plus;1}d_{x&plus;t}
+[f20]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=\left&space;(&space;\frac{1}{D_x}&space;\right&space;)\sum_{t=0}^{n-1}C_{x&plus;t}
+[f21]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\tfrac{}{}|}=\frac{M_x-M_{x&plus;n}}{D_x}
 [f22]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{|}
-[f23]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{n|}}}
+[f23]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{\tfrac{}{}|}}{\ddot{a}_{x:\overline{n|}}}
 [f24]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{|}
-[f25]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{m|}}}
-[f26]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}^{|}
-[f27]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}^{|}=\frac{i}{\delta&space;}A_{x:\overline{n|}}^{|}
-[f28]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}^{|}
-[f29]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}^{|}=\frac{\overline{A}_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{n|}}}
-[f30]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}^{|}
-[f31]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}^{|}=\frac{\overline{A}_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{m|}}}
+[f25]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{\tfrac{}{}|}}{\ddot{a}_{x:\overline{m|}}}
+[f26]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}^{\tfrac{}{}|}
+[f27]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}^{\tfrac{}{}|}=\frac{i}{\delta&space;}A_{x:\overline{n|}}^{\tfrac{}{}|}
+[f28]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}^{\tfrac{}{}|}
+[f29]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}^{\tfrac{}{}|}=\frac{\overline{A}_{x:\overline{n|}}^{\tfrac{}{}|}}{\ddot{a}_{x:\overline{n|}}}
+[f30]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}^{\tfrac{}{}|}
+[f31]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}^{\tfrac{}{}|}=\frac{\overline{A}_{x:\overline{n|}}^{\tfrac{}{}|}}{\ddot{a}_{x:\overline{m|}}}
 [f32]: https://latex.codecogs.com/svg.image?A_x
 [f33]: https://latex.codecogs.com/svg.image?A_x=\left&space;(&space;\frac{1}{v^xl_x}&space;\right&space;)\sum_{t=0}^{\infty}v^{x&plus;t&plus;1}d_{x&plus;t}
 [f34]: https://latex.codecogs.com/svg.image?A_x=\left&space;(&space;\frac{1}{D_x}&space;\right&space;)\sum_{t=0}^{\infty}C_{x&plus;t}
@@ -226,7 +226,7 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 [f44]: https://latex.codecogs.com/svg.image?_m\overline{P}_x
 [f45]: https://latex.codecogs.com/svg.image?_m\overline{P}_x=\frac{\overline{A}_x}{\ddot{a}_{x:\overline{m|}}}
 [f46]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}
-[f47]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}=A_{x:\overline{n|}}^{|}&plus;A_{x:\overline{n|}}^{\&space;\&space;|}
+[f47]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}=A_{x:\overline{n|}}^{\tfrac{}{}|}&plus;A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
 [f48]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}=\frac{M_x-M_{x&plus;n}}{D_x}&plus;\frac{D_{x&plus;n}}{D_x}
 [f49]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}=\frac{M_x-M_{x&plus;n}&plus;D_{x&plus;n}}{D_x}
 [f50]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}
@@ -234,8 +234,8 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 [f52]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}
 [f53]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}=\frac{A_{x:\overline{n|}}}{\ddot{a}_{x:\overline{m|}}}
 [f54]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}
-[f55]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}=\overline{A}_{x:\overline{n|}}^{|}&plus;A_{x:\overline{n|}}^{\&space;\&space;|}
-[f56]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}=\frac{i}{\delta&space;}A_{x:\overline{n|}}^{|}&plus;A_{x:\overline{n|}}^{\&space;\&space;|}
+[f55]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}=\overline{A}_{x:\overline{n|}}^{\tfrac{}{}|}&plus;A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
+[f56]: https://latex.codecogs.com/svg.image?\overline{A}_{x:\overline{n|}}=\frac{i}{\delta&space;}A_{x:\overline{n|}}^{\tfrac{}{}|}&plus;A_{x:\overline{n|}}^{\tfrac{}{}\tfrac{}{}\tfrac{}{}\tfrac{}{}|}
 [f57]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}
 [f58]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}=\frac{\overline{A}_{x:\overline{n|}}}{\ddot{a}_{x:\overline{n|}}}
 [f59]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}
