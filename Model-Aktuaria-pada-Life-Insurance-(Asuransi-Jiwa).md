@@ -64,8 +64,9 @@ Selanjutnya, ![f15] dapat diformulasikan dengan
 
 ![f21]
 
-Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat
-dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula _Actuary Present Value (APV)_ dari _Term Life Insurance_ (![f15]) dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan
+### _Net Annual Premium_ dari _Term Life Insurance_
+
+Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula [_Actuary Present Value (APV)_ dari _Term Life Insurance_ (![f15])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#actuary-present-value-apv-dari-term-life-insurance) dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan
 dengan
 
 ## _Net Annual Premium_ dari _Term Life Insurance_
