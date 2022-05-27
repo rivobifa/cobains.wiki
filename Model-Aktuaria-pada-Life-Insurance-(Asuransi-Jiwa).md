@@ -137,11 +137,19 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 
 Nilai sekarang _Endowment Insurance_ yang dibayar segera saat kematian terjadi dinotasikan dengan ![f54] . Dickson (2009:89) menyatakan bahwa terdapat ekspresi yang mirip antara _Endowment Insurance_ yang pembayarannya dilakukan segera dengan pembayaran yang dilakukan pada akhir tahun kematian sehingga ![f54] dapat diperoleh dengan
 
+![f55]
+
 Dengan melihat kembali formula ![f26] maka ![f54] dapat diformulasikan dengan
+
+![f56]
 
 Premi neto _Endowment Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f57] Dalam hal ini, proses perhitungan akan menggunakan formula ![f46] dan ![f61] sehingga dapat diformulasikan dengan
 
+![f58]
+
 Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f59] dan dapat diformulasikan dengan
+
+![f60]
 
 ***
 
