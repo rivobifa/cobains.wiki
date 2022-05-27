@@ -39,3 +39,30 @@ Menurut Artika (2018:129) Asuransi jiwa itu terdiri dari beberapa jenis, di anta
 [6] Salim, Abbas. 2007. Asuransi dan Manajemen Risiko. Jakarta: Raja Grafindo Persada.
 
 [7] Sudarto, J. 1976. Dasar - Dasar Ilmu Pasti Asuransi Jiwa. Jakarta: BUMIPUTERA 1912.
+
+
+[f]: https://latex.codecogs.com/svg.image?n
+[f]: https://latex.codecogs.com/svg.image?m
+[f]: https://latex.codecogs.com/svg.image?x
+[f]: https://latex.codecogs.com/svg.image?_nE_x
+[f]: https://latex.codecogs.com/svg.image?_nE_x=v^n\tfrac{}{}_np_x
+[f]: https://latex.codecogs.com/svg.image?_nE_x=\frac{v^nl_{x&plus;n}}{l_x}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\&space;\&space;\&space;|}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{\&space;\&space;\&space;|}=\frac{D_{x&plus;n}}{D_x}
+[f]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\&space;\&space;|}
+[f]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{\&space;\&space;|}=\frac{A_{x:\overline{n|}}^{\&space;\&space;\&space;|}}{\ddot{a}_{x:\overline{n|}}}
+[f]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\&space;\&space;|}
+[f]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{\&space;\&space;|}=\frac{A_{x:\overline{n|}}^{\&space;\&space;\&space;|}}{\ddot{a}_{x:\overline{m|}}}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=vq_x&plus;v^2\tfrac{}{}_{1|}q_x&plus;v^3\tfrac{}{}_{2|}q_x&plus;...&plus;v^n\tfrac{}{}_{n-1|}q_x
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\sum_{t=0}^{n-1}v^{t&plus;1}\tfrac{}{}_{t|}q_x
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{l_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{t&plus;1}d_{x&plus;t}
+[f]: https://latex.codecogs.com/svg.image?C_x=v^{x&plus;1}d_x
+[f]: https://latex.codecogs.com/svg.image?M_x=\sum_{t=0}^{\infty}C_{x&plus;t}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{v^xl_x}&space;\right&space;)\sum_{t=0}^{n-1}v^{x&plus;t&plus;1}d_{x&plus;t}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\left&space;(&space;\frac{1}{D_x}&space;\right&space;)\sum_{t=0}^{n-1}C_{x&plus;t}
+[f]: https://latex.codecogs.com/svg.image?A_{x:\overline{n|}}^{|}=\frac{M_x-M_{x&plus;n}}{D_x}
+[f]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{|}
+[f]: https://latex.codecogs.com/svg.image?P_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{n|}}}
+[f]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{|}
+[f]: https://latex.codecogs.com/svg.image?_mP_{x:\overline{n|}}^{|}=\frac{A_{x:\overline{n|}}^{|}}{\ddot{a}_{x:\overline{m|}}}
