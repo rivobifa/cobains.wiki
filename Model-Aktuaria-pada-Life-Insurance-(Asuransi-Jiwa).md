@@ -81,7 +81,7 @@ diformulasikan dengan
 
 # _Whole Life Insurance_ (Asuransi Jiwa Seumur Hidup)
 
-Polis asuransi seumur hidup menyatakan bahwa klaim kematian akan dibayar kapan saja kematian itu terjadi (Sudarto, 1976:62). _Whole Life Insurance_ merupakan _Term Life Insurance_ dengan jangka waktu hingga peserta meninggal karena jumlah manfaat akan diberikan kapan saja kematian terjadi.
+Polis asuransi seumur hidup menyatakan bahwa klaim kematian akan dibayar kapan saja kematian itu terjadi (Sudarto, 1976:62). _Whole Life Insurance_ merupakan [_Term Life Insurance_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#term-life-insurance-asuransi-jiwa-berjangka) dengan jangka waktu hingga peserta meninggal karena jumlah manfaat akan diberikan kapan saja kematian terjadi.
 
 ## _Whole Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
