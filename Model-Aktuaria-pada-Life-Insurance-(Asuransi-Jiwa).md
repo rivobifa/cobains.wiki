@@ -66,17 +66,30 @@ Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dila
 
 ## _Term Life Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
 
-Pada kenyataannya peserta mungkin saja menginginkan pembayaran jumlah manfaat tidak dilakukan pada akhir tahun kematian, melainkan segera saat kematian terjadi. Nilai sekarang term life insurance yang memberikan pembayaran sebesar 1 dengan ![f2] tahun pada usia ![f1] yang dibayarkan segera dinotasikan dengan ![f26] . Jordan (1991:71) menyatakan bahwa terdapat hubungan antara pembayaran jumlah manfaat segera saat kematian terjadi dengan pembayaran jumlah manfaat pada akhir tahun kematian. Hubungan tersebut dapat diformulasikan dengan
+Pada kenyataannya peserta mungkin saja menginginkan pembayaran jumlah manfaat tidak dilakukan pada akhir tahun kematian, melainkan segera saat kematian terjadi. Nilai sekarang _Term Life Insurance_ yang memberikan pembayaran sebesar 1 dengan ![f2] tahun pada usia ![f1] yang dibayarkan segera dinotasikan dengan ![f26] . Jordan (1991:71) menyatakan bahwa terdapat hubungan antara pembayaran jumlah manfaat segera saat kematian terjadi dengan pembayaran jumlah manfaat pada akhir tahun kematian. Hubungan tersebut dapat diformulasikan dengan
 
 ![f27]
 
+Premi neto _Term Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f28] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f26] dan ![f61] sehingga dapat diformulasikan dengan
+
+![f29]
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f30] dan dapat
+diformulasikan dengan
+
+![f31]
+
 # _Whole Life Insurance_ (Asuransi Jiwa Seumur Hidup)
+
+Polis asuransi seumur hidup menyatakan bahwa klaim kematian akan dibayar kapan saja kematian itu terjadi (Sudarto, 1976:62). _Whole Life Insurance_ merupakan _Term Life Insurance_ dengan jangka waktu hingga peserta meninggal karena jumlah manfaat akan diberikan kapan saja kematian terjadi.
 
 ## _Whole Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
 ## _Whole Life Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
 
 # _Endowment Insurance_ (Asuransi Dwiguna)
+
+Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merupakan gabungan dari asuransi _Pure Endowment_ dan asuransi berjangka yang berarti dalam maupun saat berakhirnya masa pertanggungan kepada pemegang polis, baik meninggal maupun bertahan hidup akan dibayar uang pertanggungan. Kontrak asuransi _endowment_ menyediakan manfaat pasti, apakah tertanggung masih hidup sampai habis kontrak ataukah ia meninggal sebelum itu (Morton, 1995:57).
 
 ## _Endowment Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
