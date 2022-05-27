@@ -4,6 +4,30 @@ Menurut Artika (2018:129) Asuransi jiwa itu terdiri dari beberapa jenis, di anta
 
 # _Pure Endowment_ (Endowment Murni)
 
+_Pure endowment_ merupakan salah satu jenis asuransi jiwa yang menyediakan jaminan pembayaran pada akhir tahun ![f2] apabila peserta masih hidup. Kontrak asuransi _pure endowment_ adalah suatu kontrak yang akan membayar manfaat hanya kepada mereka yang tetap hidup sampai periode tertentu, mereka yang tidak dapat hidup sampai periode tertentu tersebut, tidak menerima apa – apa (Morton, 1995:56).
+
+Nilai sekarang pada usia ![f1] dari sebuah _pure endowment_ dengan ![f2] tahun sebesar 1 dilambangkan dengan ![f6] dan dapat ditulis dengan
+
+![f7]
+
+Dengan melihat kembali formula (2.6) maka diperoleh
+
+![f8]
+
+Nilai sekarang _pure endowment_ sering dihadirkan dalam notasi ![f9] . Dalam hal ini, digunakan [komutasi](https://github.com/anotherbeef/cobains/wiki/Komutasi) maka ![f9] dapat diformulasikan dengan
+
+![f10]
+
+Formula ![f9] merupakan bentuk _net single premium_ atau premi yang dibayar sekaligus. Namun, dalam bisnis asuransi yang berjalan, peserta juga dapat membayar premi dengan cicilan per tahun yang dilakukan di awal periode. Cicilan menjadi kurang tepat apabila dilakukan di akhir periode. Hal tersebut dikarenakan premi menjadi salah satu syarat perjanjian pertanggungan dapat berjalan sehingga premi yang belum dibayarkan (dibayar setelah pertanggungan berjalan) akan mengganggu persayaratan tersebut dan berkemungkinan menimbulkan dispute di tengah jalannya pertanggungan. Oleh karena itu, konsep cicilan per tahun akan mengkombinasi antara _APV (Actuarial Present Value)_ dari _life insurance_ dengan _life annuity due_.
+
+Dalam hal ini, proses perhitungan cicilan dari premi neto _pure endowment_ akan menggunakan formula ![f9] dan formula [_temporary life annuity due_ (![f63])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) . Premi neto _pure endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] dan dapat diformulasikan dengan
+
+![f12]
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f13] dan dapat diformulasikan dengan
+
+![f14]
+
 # _Term Life Insurance_ (Asuransi Jiwa Berjangka)
 
 ## _Term Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
@@ -103,3 +127,4 @@ Menurut Artika (2018:129) Asuransi jiwa itu terdiri dari beberapa jenis, di anta
 [f60]: https://latex.codecogs.com/svg.image?\overline{P}_{x:\overline{n|}}=\frac{\overline{A}_{x:\overline{n|}}}{\ddot{a}_{x:\overline{n|}}}
 [f61]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}
 [f62]: https://latex.codecogs.com/svg.image?_m\overline{P}_{x:\overline{n|}}=\frac{\overline{A}_{x:\overline{n|}}}{\ddot{a}_{x:\overline{m|}}}
+[f63]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\overline{n|}}
