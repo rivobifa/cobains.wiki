@@ -73,10 +73,10 @@ Ketika pembayaran ![f15] dimulai pada awal periode, anuitas disebut sebagai _tem
 [f12]: https://latex.codecogs.com/svg.image?t=1
 [f13]: https://latex.codecogs.com/svg.image?t=0
 [f14]: https://latex.codecogs.com/svg.image?\ddot{a}=\frac{N_x}{D_x}
-[f15]: https://latex.codecogs.com/svg.image?a_{x:\bar{n|}}
+[f15]: https://latex.codecogs.com/svg.image?a_{x:\overline{n|}}
 [f16]: https://latex.codecogs.com/svg.image?n
-[f17]: https://latex.codecogs.com/svg.image?a_{x:\bar{n|}}=vp_x&plus;v^2\tfrac{}{}_2p_x&plus;v^3\tfrac{}{}_3p_x&plus;...&plus;v^n\tfrac{}{}_np_x
-[f18]: https://latex.codecogs.com/svg.image?a_{x:\bar{n|}}=\frac{1}{D_x}\sum_{t=1}^{n}D_{x&plus;t}
-[f19]: https://latex.codecogs.com/svg.image?a_{x:\bar{n|}}=\frac{N_{x&plus;1}-N_{x&plus;1&plus;n}}{D_x}
-[f20]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\bar{n|}}
-[f21]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\bar{n|}}=\frac{N_x-N_{x&plus;n}}{D_x}
+[f17]: https://latex.codecogs.com/svg.image?a_{x:\overline{n|}}=vp_x&plus;v^2\tfrac{}{}_2p_x&plus;v^3\tfrac{}{}_3p_x&plus;...&plus;v^n\tfrac{}{}_np_x
+[f18]: https://latex.codecogs.com/svg.image?a_{x:\overline{n|}}=\frac{1}{D_x}\sum_{t=1}^{n}D_{x&plus;t}
+[f19]: https://latex.codecogs.com/svg.image?a_{x:\overline{n|}}=\frac{N_{x&plus;1}-N_{x&plus;1&plus;n}}{D_x}
+[f20]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\overline{n|}}
+[f21]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\overline{n|}}=\frac{N_x-N_{x&plus;n}}{D_x}
