@@ -85,7 +85,39 @@ Polis asuransi seumur hidup menyatakan bahwa klaim kematian akan dibayar kapan s
 
 ## _Whole Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
+Dalam hal tabel mortalita merupakan gambaran probabilitas kematian suatu daerah maka batas jangka waktu akan diperpanjang sampai akhir tabel mortalita, dengan kata lain asumsi seseorang hidup paling lama adalah hingga usia pada akhir tabel mortalita. Hal tersebut akan menyebabkan nilai ![f2] pada formula _Term Life Insurance_ menjadi ![f4] sehingga tercipta _Whole Life Insurance_. Nilai sekarang _Whole Life Insurance_ dengan pembayaran dilakukan pada akhir tahun kematian dinotasikan dengan ![f32] dan dapat ditulis dengan
+
+![f33]
+
+Simbol atau tanda ![f76] digunakan untuk ![f5] .
+
+Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f32] dapat diformulasikan dengan
+
+![f34]
+
+![f35]
+
+Premi neto _Whole Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f36]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f32] dan ![f77] sehingga dapat diformulasikan dengan
+
+![f37]
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f38] dan dapat diformulasikan dengan
+
+![f39]
+
 ## _Whole Life Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
+
+Nilai sekarang _Whole Life Insurance_ yang dibayar segera saat kematian terjadi dinotasikan dengan ![f32]. Dickson (2009:94) menyatakan bahwa terdapat hubungan antara _Whole Life Insurance_ yang pembayarannya dilakukan segera dengan pembayaran yang dilakukan pada akhir tahun kematian sehingga ![f32] dapat diformulasikan dengan
+
+![f41]
+
+Premi neto _Whole Life Insurance (The Moment of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan atau cicilan per tahun seumur hidup yang dinotasikan dengan ![f42]. Dalam hal ini, proses perhitungan akan menggunakan formula ![f40] dan ![f77] sehingga dapat diformulasikan dengan
+
+![f43]
+
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f44] dan dapat diformulasikan dengan
+
+![f45]
 
 # _Endowment Insurance_ (Asuransi Dwiguna)
 
@@ -189,3 +221,5 @@ Menurut Futami (1993:88) asuransi dwiguna adalah suatu jenis asuransi yang merup
 [f73]: https://latex.codecogs.com/svg.image?C_x
 [f74]: https://latex.codecogs.com/svg.image?M_x
 [f75]: https://latex.codecogs.com/svg.image?R_x
+[f76]: https://latex.codecogs.com/svg.image?\infty
+[f77]: https://latex.codecogs.com/svg.image?\ddot{a}_x
