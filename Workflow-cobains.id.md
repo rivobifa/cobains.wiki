@@ -47,7 +47,7 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 | 7.  | Premi cicilan neto       | Rp100,000/ tahun |
 | 8.  | Fitur cicilan            | Aktif |
 | 9.  | Periode cicilan premi    | 5 tahun |
-| 10. | Tingkat bunga            | 4.40% | berdasarkan rataan 36 bulan BI7DRR (dihitung mundur dari 20 Januari 2022) |
+| 10. | Tingkat bunga            | 4.40% berdasarkan rataan 36 bulan BI7DRR (dihitung mundur dari 20 Januari 2022) |
 | 11. | Tabel mortalita          | Tabel Mortalita IV tahun 2019 |
 | 12. | Jenis anuitas            | Annuity Due |
 
