@@ -6,7 +6,7 @@ Menurut Artika (2018:129) Asuransi jiwa itu terdiri dari beberapa jenis, di anta
 
 _Pure Endowment_ merupakan salah satu jenis asuransi jiwa yang menyediakan jaminan pembayaran pada akhir tahun ![f2] apabila peserta masih hidup. Kontrak asuransi _Pure Endowment_ adalah suatu kontrak yang akan membayar manfaat hanya kepada mereka yang tetap hidup sampai periode tertentu, mereka yang tidak dapat hidup sampai periode tertentu tersebut, tidak menerima apa – apa (Morton, 1995:56).
 
-Nilai sekarang pada usia ![f1] dari sebuah _Pure Endowment_ dengan ![f2] tahun sebesar 1 dilambangkan dengan ![f6] dan dapat ditulis dengan
+Nilai sekarang atau _Actuary Present Value (APV)_ dari _Pure Endowment_ pada usia ![f1] dari sebuah _Pure Endowment_ dengan ![f2] tahun sebesar 1 dilambangkan dengan ![f6] dan dapat ditulis dengan
 
 ![f7]
 
@@ -14,21 +14,15 @@ Dengan melihat kembali formula [Probabilitas Hidup (![f64])](https://github.com/
 
 ![f8]
 
-## _Actuary Present Value (APV)_ dari _Pure Endowment_
-
 Nilai sekarang _Pure Endowment_ sering dihadirkan dalam notasi ![f9] . Dalam hal ini, digunakan [Komutasi (![f70])](https://github.com/anotherbeef/cobains/wiki/Komutasi) pada formula ![f6] maka ![f9] dapat diformulasikan dengan
 
 ![f10]
 
 Formula tersebut merupakan bentuk _net single premium_ atau premi yang dibayar sekaligus.
 
-## _Net Annual Premium_ dari _Pure Endowment_
-
 Dalam bisnis asuransi yang berjalan, peserta juga dapat membayar premi dengan cicilan per tahun yang dilakukan di awal periode. Cicilan menjadi kurang tepat apabila dilakukan di akhir periode. Hal tersebut dikarenakan premi menjadi salah satu syarat perjanjian pertanggungan dapat berjalan sehingga premi yang belum dibayarkan (dibayar setelah pertanggungan berjalan) akan mengganggu persayaratan tersebut dan berkemungkinan menimbulkan dispute di tengah jalannya pertanggungan. Oleh karena itu, konsep cicilan per tahun akan mengkombinasi antara _APV_ dari _life insurance_ dengan _life annuity due_.
 
-Dalam hal ini, proses perhitungan cicilan dari premi neto _Pure Endowment_ akan menggunakan formula [_Actuary Present Value (APV)_ dari _Pure Endowment_ (![f9])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#actuary-present-value-apv-dari-pure-endowment) dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) .
-
-Premi neto _Pure Endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] dan dapat diformulasikan dengan
+Premi neto _Pure Endowment_ dengan cicilan per tahun yang mengikuti periode pertanggungan dinotasikan dengan ![f11] . Dalam hal ini, proses perhitungan cicilan dari premi neto _Pure Endowment_ akan menggunakan formula ![f9] dan formula ![f61] sehingga dapat diformulasikan dengan
 
 ![f12]
 
@@ -42,9 +36,7 @@ Sebuah asuransi yang memberikan pembayaran jumlah manfaat hanya jika kematian te
 
 ## _Term Life Insurance_ dengan Pembayaran pada Akhir Tahun Kematian _(The End of The Year of Death)_
 
-### _Actuary Present Value (APV)_ dari _Term Life Insurance_
-
-Nilai sekarang Term Life Insurance dinotasikan dengan ![f15] untuk memberikan pembayaran sebesar 1 dengan ![f2] tahun pada usia ![f1] yang dibayarkan pada akhir tahun kematian menyatakan kematian akan terjadi dalam satu tahun tertentu sehingga pembayaran perlu dikalikan dengan nilai sekarang. Nilai ini dapat ditulis sebagai
+Nilai sekarang atau _Actuary Present Value (APV)_ dari _Term Life Insurance_ dinotasikan dengan ![f15] untuk memberikan pembayaran sebesar 1 dengan ![f2] tahun pada usia ![f1] yang dibayarkan pada akhir tahun kematian menyatakan kematian akan terjadi dalam satu tahun tertentu sehingga pembayaran perlu dikalikan dengan nilai sekarang. Nilai ini dapat ditulis sebagai
 
 ![f16]
 
@@ -64,14 +56,19 @@ Selanjutnya, ![f15] dapat diformulasikan dengan
 
 ![f21]
 
-### _Net Annual Premium_ dari _Term Life Insurance_
+Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula ![f15] dan formula ![f61] sehingga dapat diformulasikan dengan
 
-Premi neto _Term Life Insurance (The End of The Year of Death)_ dapat dibayar dengan cicilan per tahun yang mengikuti periode pertanggungan yang dinotasikan dengan ![f22] . Dalam hal ini, proses perhitungan akan menggunakan formula [_Actuary Present Value (APV)_ dari _Term Life Insurance_ (![f15])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa)#actuary-present-value-apv-dari-term-life-insurance) dan formula [_Temporary Life Annuity Due_ (![f61])](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#temporary-life-annuity-anuitas-jiwa-berjangka) sehingga dapat diformulasikan
-dengan
+![f23]
 
-## _Net Annual Premium_ dari _Term Life Insurance_
+Jika pembayaran cicilan tersebut tidak mengikuti periode pertanggungan atau dilakukan ![f3] tahun, fungsi dinotasikan dengan ![f24] dan dapat diformulasikan dengan
+
+![f25]
 
 ## _Term Life Insurance_ dengan Pembayaran Segera saat Kematian Terjadi _(The Moment of Death)_
+
+Pada kenyataannya peserta mungkin saja menginginkan pembayaran jumlah manfaat tidak dilakukan pada akhir tahun kematian, melainkan segera saat kematian terjadi. Nilai sekarang term life insurance yang memberikan pembayaran sebesar 1 dengan ![f2] tahun pada usia ![f1] yang dibayarkan segera dinotasikan dengan ![f26] . Jordan (1991:71) menyatakan bahwa terdapat hubungan antara pembayaran jumlah manfaat segera saat kematian terjadi dengan pembayaran jumlah manfaat pada akhir tahun kematian. Hubungan tersebut dapat diformulasikan dengan
+
+![f27]
 
 # _Whole Life Insurance_ (Asuransi Jiwa Seumur Hidup)
 
