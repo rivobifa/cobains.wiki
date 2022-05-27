@@ -14,7 +14,7 @@ Dengan melihat kembali formula [Probabilitas Hidup (![f64])](https://github.com/
 
 ![f8]
 
-Nilai sekarang _Pure Endowment_ sering dihadirkan dalam notasi ![f9] . Dalam hal ini, digunakan [Komutasi (![f70])](https://github.com/anotherbeef/cobains/wiki/Komutasi) pada formula ![f6] maka ![f9] dapat diformulasikan dengan
+Nilai sekarang _Pure Endowment_ sering dihadirkan dalam notasi ![f9] . Dalam hal ini, digunakan [Komutasi (![f70])](https://github.com/anotherbeef/cobains/wiki/Komutasi) pada formula ![f6] sehingga ![f9] dapat diformulasikan dengan
 
 ![f10]
 
@@ -46,9 +46,7 @@ Dengan melihat kembai formula [Probabilitas Mati (![f65])](https://github.com/an
 
 ![f18]
 
-[Komutasi](https://github.com/anotherbeef/cobains/wiki/Komutasi) akan digunakan untuk menyederhanakan perhitungan. Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.com/anotherbeef/cobains/wiki/Komutasi).
-
-Selanjutnya, ![f15] dapat diformulasikan dengan
+Dalam hal ini, digunakan [Komutasi (![f70], ![f73], dan ![f74])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f15] dapat diformulasikan dengan
 
 ![f19]
 
