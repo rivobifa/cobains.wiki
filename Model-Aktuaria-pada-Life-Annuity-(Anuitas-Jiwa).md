@@ -16,7 +16,7 @@ Dengan melihat kembali formula [Probabilitas Hidup dan Mati](https://github.com/
 
 ![f4]
 
-Dalam hal ini, digunakan [Komutasi (![f5] dan ![f6])](https://github.com/anotherbeef/cobains/wiki/Komutasi) maka ![f1] dapat diformulasikan dengan
+Dalam hal ini, digunakan [Komutasi (![f5] dan ![f6])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f1] dapat diformulasikan dengan
 
 ![f7]
 
@@ -38,7 +38,7 @@ Sebuah _Life Annuity_ sebesar 1 dibayarkan setiap tahun selama peserta hidup yan
 
 ![f17]
 
-Dengan menggunakan langkah yang sama dengan [_Whole Life Annuity_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) serta penggunaan [Komutasi (![f5] dan ![f6])](https://github.com/anotherbeef/cobains/wiki/Komutasi) maka ![f15] dapat diformulasikan dengan
+Dengan menggunakan langkah yang sama dengan [_Whole Life Annuity_](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa)#whole-life-annuity-anuitas-jiwa-seumur-hidup) serta penggunaan [Komutasi (![f5] dan ![f6])](https://github.com/anotherbeef/cobains/wiki/Komutasi) sehingga ![f15] dapat diformulasikan dengan
 
 ![f18]
 
