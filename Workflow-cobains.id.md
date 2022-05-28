@@ -134,7 +134,7 @@ _User input_ akan dibagi menjadi dua, yaitu:
 
 1. **_Basic input mode_** adalah mode input dasar yang bisa dilakukan oleh user.
 
-2. **_Advanced input mode_** adalah mode input lanjutan yang bisa dilakukan oleh user. Mode ini hadir karena input telah memiliki standar atau telah ditetapkan oleh suatu organisasi dan diakui ketetapannya oleh regulator.
+2. **_Advanced input mode_** adalah mode input lanjutan yang bisa dilakukan oleh user. Mode ini hadir karena input telah memiliki standar atau telah ditetapkan atau diakui oleh suatu organisasi atau regulator.
 
 Berikut merupakan tabel dari kriteria input.
 
