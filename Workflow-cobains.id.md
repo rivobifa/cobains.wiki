@@ -136,7 +136,7 @@ _User input_ akan dibagi menjadi dua, yaitu:
 
 Berikut merupakan tabel dari kriteria input.
 
-| Nama Input                        | Mode     | _Required_ | _Dependence_ | Jenis Input | Pilihan <br />(Jika Ada) |
+| Nama Input                        | Mode     | _Required_ | _Dependence_ | Jenis Input | Pilihan (Jika Ada) |
 | ---                               | :---:    | :---:      | ---        | :---:          | ---                      |
 | Jenis kelamin                     | _Basic_    | ✓          |            | Pilihan     | - Laki-laki <br /> - Perempuan |
 | Usia                              | _Basic_    | ✓          |            | Angka       |  |
