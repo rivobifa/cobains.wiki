@@ -146,7 +146,7 @@ Berikut merupakan tabel dari kriteria input.
 | Periode pertanggungan             | _Basic_    | Jenis Produk      | Angka       |  |
 | Jenis perhitungan                 | _Basic_    |            | Pilihan     | - Hitung premi neto <br /> - Hitung jumlah manfaat |
 | - Jumlah manfaat <br /> - jumlah premi neto | Basic    | Jenis Perhitungan      | Angka       |  |
-| Fitur cicilan                     | _Basic_    | Jenis Perhitungan       | _Checklist_ | _on_ / _off_ |
+| Fitur cicilan                     | _Basic_    | Jenis Perhitungan       | _Checklist_ | _On_ / _off_ |
 | Periode cicilan                   | _Advanced_ | Fitur Cicilan       | Angka       |  |
 | Tingkat bunga                     | _Advanced_ | BI7DRR      | Angka       |  |
 | Waktu pembayaran manfaat          | _Advanced_ | Jenis Produk       | Pilihan     | - _The end of the year of death_ <br /> - _The moment of death_|
