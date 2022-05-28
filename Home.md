@@ -9,3 +9,4 @@ Berikut merupakan urutan dalam mempelajari aktuaria asuransi jiwa.
 4. [Model Aktuaria pada _Life Annuity_ (Anuitas Jiwa)](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Annuity-(Anuitas-Jiwa))
 5. [Model Aktuaria pada _Life Insurance_ (Asuransi Jiwa)](https://github.com/anotherbeef/cobains/wiki/Model-Aktuaria-pada-Life-Insurance-(Asuransi-Jiwa))
 6. [_Workflow_ cobains.id](https://github.com/anotherbeef/cobains/wiki/Workflow-cobains.id)
+7. [Metode Pengembangan Aplikasi](https://github.com/anotherbeef/cobains/wiki/Metode-Pengembangan-Aplikasi)
