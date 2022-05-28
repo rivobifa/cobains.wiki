@@ -18,7 +18,7 @@ Tahap ini mengahasilkan gambaran produk setelah selesai dibangun. Hasil tersebut
 
 ## _Analysis_
 
-Pada tahap ini dilakukan analisis terhadap skema aplikasi website yang mencakup cara kerja sistem seperti yang ada pada bagian Bagaimana Cara Sistem Bekerja? dan skenario _user experience_. Teknologi yang digunakan pada tahap ini adalah teknologi _brainstorming_ seperti [Miro](https://miro.com/), Microsoft Visio, dan Microsoft Excel.
+Pada tahap ini dilakukan analisis terhadap skema aplikasi website yang mencakup cara kerja sistem seperti yang ada pada [Workflow cobains.id](https://github.com/anotherbeef/cobains/wiki/Workflow-cobains.id) dan skenario _user experience_. Teknologi yang digunakan pada tahap ini adalah teknologi _brainstorming_ seperti [Miro](https://miro.com/), Microsoft Visio, dan Microsoft Excel.
 
 ## _Design_
 
