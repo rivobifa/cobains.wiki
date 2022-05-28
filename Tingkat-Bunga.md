@@ -33,21 +33,23 @@ pada akhir tahun ke-2 adalah ![f11], kemudian dapat disederhanakan dengan
 
 ![f14]
 
-Jumlah pada akhir tahun ke-2 akan menjadi pokok untuk akhir tahun ke-3,
-dan seterusnya. Jumlah pokok dengan bunganya pada akhir tahun ke-![f15]
-dinotasikan dengan ![f16] dan dapat diformulasikan dengan
+Jumlah pada akhir tahun ke-2 akan menjadi pokok untuk akhir tahun ke-3, dan seterusnya. Jumlah pokok dengan bunganya pada akhir tahun ke-![f15] dinotasikan dengan ![f16] dan dapat diformulasikan dengan
 
 ![f17]
+
+## Faktor Diskonto
 
 Besaran ![f18] sering disebut sebagai faktor akumulasi karena mengakumulasikan investasi pada awal periode menjadi jumlah akumulasi pada akhir periode. Oleh karena itu, pada bunga majemuk dapat diformulasikan suatu faktor diskonto sebagai berikut
 
 ![f19]
 
-Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya atau terus menerus disebut sebagai _force of interest_. Ini akan mereferensikan bunga kontinue. Menurut Vaaler (2009:52) _force of interest_ dinotasikan dengan 𝛿 dan dapat diformulasikan dengan
+## _Force of Interest_
 
-![f20]
+Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya atau terus menerus disebut sebagai _force of interest_. Ini akan mereferensikan bunga kontinu. Menurut Vaaler (2009:52) _force of interest_ dinotasikan dengan ![f20] dan dapat diformulasikan dengan
 
 ![f21]
+
+![f22]
 
 ***
 
@@ -81,5 +83,6 @@ Tingkat bunga yang dimajemukkan setiap pecahan terkecil hingga tiap detiknya ata
 [f17]: https://latex.codecogs.com/svg.image?P_t=P_0(1&plus;i)^t
 [f18]: https://latex.codecogs.com/svg.image?(1&plus;i)
 [f19]: https://latex.codecogs.com/svg.image?v=\frac{1}{1&plus;i}&space;
-[f20]: https://latex.codecogs.com/svg.image?\delta=\displaystyle&space;\lim_{m&space;\to&space;\infty}i^m
-[f21]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
+[f20]: https://latex.codecogs.com/svg.image?\delta
+[f21]: https://latex.codecogs.com/svg.image?\delta=\displaystyle&space;\lim_{m&space;\to&space;\infty}i^m
+[f22]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
