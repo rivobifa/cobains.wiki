@@ -79,7 +79,7 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 | _Whole Life Insurance_ | Rp100,000                      | Rp459,138.84       | 3,886,085.91   |
 | _Endowment Insurance_  | Rp100,000                      | Rp459,138.84       | 704,823.62     |
 
-Setelah uji coba selesai maka dilakukan pencocokan data ringkasan asumsi aktuaria asuransi jiwa dengan metode manual dan aplikasi _website_. Hasil pencocokan menunjukan kedua data memiliki nilai yang sama. Hal tersebut mengartikan bahwa _prototype_ aplikasi _website_ telah mampu melakukan proses pembuatan asumsi aktuaria asuransi jiwa sendiri walaupun dalam bentuk neto.
+Setelah uji coba selesai maka dilakukan pencocokan data ringkasan asumsi aktuaria asuransi jiwa dengan metode manual dan aplikasi _website_. Hasil pencocokan menunjukan kedua data memiliki nilai yang sama. Hal tersebut mengartikan bahwa _prototype_ aplikasi _website_ **telah mampu** melakukan proses pembuatan asumsi aktuaria asuransi jiwa sendiri walaupun dalam bentuk neto.
 
 # _Deployment_
 
