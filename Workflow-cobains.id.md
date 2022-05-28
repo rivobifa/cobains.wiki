@@ -11,5 +11,3 @@ Berikut merupakan gambaran dari alur kerja sistem aplikasi _website_ [cobains.id
 # Daftar Pustaka
 
 [1] [cobains.id | insurance tools and literature](https://cobains.id)
-
-[2] Pressman, Roger S, David Lowe. (2009). Web Engineering: A Practitioner's Approach. New York: Mcgraw-hill Companies, Inc.
