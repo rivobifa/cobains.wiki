@@ -138,20 +138,20 @@ _User input_ akan dibagi menjadi dua, yaitu:
 
 Berikut merupakan tabel dari kriteria input.
 
-| Nama Input                        | Mode     | _Required_ | _Dependence_ | Jenis Input | Pilihan (Jika Ada) |
-| ---                               | :---:    | :---:      | ---        | :---:          | ---                      |
-| Jenis kelamin                     | _Basic_    | ✓          |            | Pilihan     | - Laki-laki <br /> - Perempuan |
-| Usia                              | _Basic_    | ✓          |            | Angka       |  |
-| Jenis produk                      | _Basic_    | ✓          |            | Pilihan     | - _Pure Endowment_ <br /> - _Term Life Insurance_ <br /> - _Whole Life Insurance_ <br /> - _Endowment Insurance_ |
-| Periode pertanggungan             | _Basic_    | ✓          | Jenis Produk      | Angka       |  |
-| Jenis perhitungan                 | _Basic_    | ✓          |            | Pilihan     | - Hitung premi neto <br /> - Hitung jumlah manfaat |
-| - Jumlah manfaat <br /> - jumlah premi neto | Basic    | ✓          | Jenis Perhitungan      | Angka       |  |
-| Fitur cicilan                     | _Basic_    |            | Jenis Perhitungan       | _Checklist_ | _on_ / _off_ |
-| Periode cicilan                   | _Advanced_ |            | Fitur Cicilan       | Angka       |  |
-| Tingkat bunga                     | _Advanced_ |            | BI7DRR      | Angka       |  |
-| Waktu pembayaran manfaat          | _Advanced_ |            | Jenis Produk       | Pilihan     | - _The end of the year of death_ <br /> - _The moment of death_|
-| Tabel mortalita                   | _Advanced_ |            | - TMI 4 <br /> - TMI 3    |  |  |
-| Jenis anuitas                     | _Advanced_ |            |             | Pilihan     | - _Annuity due_ <br /> - _Ordinary Annuity_ |
+| Nama Input                        | Mode     | _Dependence_ | Jenis Input | Pilihan (Jika Ada) |
+| ---                               | :---:    | ---        | :---:          | ---                      |
+| Jenis kelamin                     | _Basic_    |            | Pilihan     | - Laki-laki <br /> - Perempuan |
+| Usia                              | _Basic_    |            | Angka       |  |
+| Jenis produk                      | _Basic_    |            | Pilihan     | - _Pure Endowment_ <br /> - _Term Life Insurance_ <br /> - _Whole Life Insurance_ <br /> - _Endowment Insurance_ |
+| Periode pertanggungan             | _Basic_    | Jenis Produk      | Angka       |  |
+| Jenis perhitungan                 | _Basic_    |            | Pilihan     | - Hitung premi neto <br /> - Hitung jumlah manfaat |
+| - Jumlah manfaat <br /> - jumlah premi neto | Basic    | Jenis Perhitungan      | Angka       |  |
+| Fitur cicilan                     | _Basic_    | Jenis Perhitungan       | _Checklist_ | _on_ / _off_ |
+| Periode cicilan                   | _Advanced_ | Fitur Cicilan       | Angka       |  |
+| Tingkat bunga                     | _Advanced_ | BI7DRR      | Angka       |  |
+| Waktu pembayaran manfaat          | _Advanced_ | Jenis Produk       | Pilihan     | - _The end of the year of death_ <br /> - _The moment of death_|
+| Tabel mortalita                   | _Advanced_ | - TMI 4 <br /> - TMI 3    |  |  |
+| Jenis anuitas                     | _Advanced_ |             | Pilihan     | - _Annuity due_ <br /> - _Ordinary Annuity_ |
 
 ***
 
