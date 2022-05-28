@@ -40,16 +40,16 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 | --- | ---                      | ---                                                                                                              |
 | 1.  | Jenis kelamin            | Laki-laki                                                                                                        |
 | 2.  | Usia                     | 25 tahun                                                                                                         |
-| 3.  | Jenis produk             | - _Pure endowment_ <br /> - _Term Life Insurance_ <br /> - _Whole Life Insurance_ <br /> - _Endowment Insurance_ |
+| 3.  | Jenis produk             | - _Pure Endowment_ <br /> - _Term Life Insurance_ <br /> - _Whole Life Insurance_ <br /> - _Endowment Insurance_ |
 | 4.  | Periode pertanggungan    | 10 tahun                                                                                                         |
-| 5.  | Waktu pembayaran manfaat | _The moment of death_                                                                                            |
+| 5.  | Waktu pembayaran manfaat | _The Moment of Death_                                                                                            |
 | 6.  | Jenis perhitungan        | Hitung jumlah manfaat                                                                                            |
 | 7.  | Premi cicilan neto       | Rp100,000/ tahun                                                                                                 |
 | 8.  | Fitur cicilan            | Aktif                                                                                                            |
 | 9.  | Periode cicilan premi    | 5 tahun                                                                                                          |
 | 10. | Tingkat bunga            | 4.40% berdasarkan rataan 36 bulan BI7DRR <br />(dihitung mundur dari 20 Januari 2022)                            |
 | 11. | Tabel mortalita          | Tabel Mortalita IV tahun 2019                                                                                    |
-| 12. | Jenis anuitas            | Annuity Due                                                                                                      |
+| 12. | Jenis anuitas            | _Annuity Due_                                                                                                      |
 
 *Radix (k) = 100,000 orang.
 
