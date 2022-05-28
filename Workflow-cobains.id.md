@@ -74,45 +74,45 @@ Untuk membedakan periode cicilan dan periode pertanggungan maka notasi periode c
 
 * **_Term Life Insurance_**
 
-  * _Single Pure Rate_
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
 
-    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f26]
+    * _Single Pure Rate_ <br /><br /> ![f26]
 
-    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f27]
+    * _Annual Pure Rate_ <br /><br /> ![f33]
 
-  * _Annual Pure Rate_
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
 
-    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f33]
+    * _Single Pure Rate_ <br /><br /> ![f27]
 
-    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f34]
+    * _Annual Pure Rate_ <br /><br /> ![f34]
 
 * **_Whole Life Insurance_**
 
-  * _Single Pure Rate_
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
 
-    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f28]
+    * _Single Pure Rate_ <br /><br /> ![f28]
 
-    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f29]
+    * _Annual Pure Rate_ <br /><br /> ![f35]
 
-  * _Annual Pure Rate_
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
 
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f35]
+    * _Single Pure Rate_ <br /><br /> ![f29]
 
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f36]
+    * _Annual Pure Rate_ <br /><br /> ![f36]
 
 * **_Endowment Insurance_**
 
-  * _Single Pure Rate_
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
 
-    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f30]
+    * _Single Pure Rate_ <br /><br /> ![f30]
 
-    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f31]
+    * _Annual Pure Rate_ <br /><br /> ![f37]
 
-  * _Annual Pure Rate_
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
 
-    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f37]
+    * _Single Pure Rate_ <br /><br /> ![f31]
 
-    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f38]
+    * _Annual Pure Rate_ <br /><br /> ![f38]
 
 ## 9. Menampilkan _Output_
 
