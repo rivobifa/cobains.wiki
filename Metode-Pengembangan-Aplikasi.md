@@ -55,6 +55,8 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 
 ### Deskripsi Hasil dengan Perhitungan Manual yang Dibantu dengan _Protoype_ Microsoft Excel
 
+Perhitungan manual dilakukan seperti yang dilakukan pada bagian menghitung [_Pure Rate_](https://github.com/anotherbeef/cobains/wiki/Workflow-cobains.id#8-menghitung-pure-rate) dengan ketentuan seperti pada bagian [Batasan Uji Coba](https://github.com/anotherbeef/cobains/wiki/Metode-Pengembangan-Aplikasi#batasan-uji-coba). Dimulai dari menghitung anuitas hingga _rate_ premi itu sendiri. Hasil dari perhitungan manual kemudian ditabulasi seperti pada tabel di bawah ini.
+
 | Jenis Produk           | Premi Cicilan Neto _(default)_ | Premi Tunggal Neto | Jumlah Manfaat |
 | ---                    | ---                            | ---                | ---            |
 | _Pure Endowment_       | Rp100,000                      | Rp459,138.84       | 711,176.94     |
