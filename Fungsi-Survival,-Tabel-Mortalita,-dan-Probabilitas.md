@@ -1,8 +1,6 @@
 # Fungsi _Survival_
 
-Fungsi _survival_ merupakan fungsi digunakan sebagai perkiraan formula
-yang memberikan asumsi nilai kemungkinan hidup seseorang hingga usia
-tertentu. Fungsi _survival_ yang mendekati dengan kondisi sebenarnya diperoleh dari proses yang cukup rumit. Jordan (1991:4) menyatakan bahwa sulit untuk menemukan ekspresi matematika, yang melibatkan sejumlah parameter kecil, yang akan cocok dengan kurva fungsi secara dekat di seluruh rentangnya.
+Fungsi _survival_ merupakan fungsi digunakan sebagai perkiraan formula yang memberikan asumsi nilai kemungkinan hidup seseorang hingga usia tertentu. Fungsi _survival_ yang mendekati dengan kondisi sebenarnya diperoleh dari proses yang cukup rumit. Jordan (1991:4) menyatakan bahwa sulit untuk menemukan ekspresi matematika, yang melibatkan sejumlah parameter kecil, yang akan cocok dengan kurva fungsi secara dekat di seluruh rentangnya.
 
 Oleh karena itu, fungsi _survival_ ditabulasikan tiap nilai usia dalam tahun hingga fungsi menghasilkan nilai probabilitas bahwa tidak ada lagi populasi yang hidup. Proses statistika yang panjang akan menunjukkan perkiraan jumlah dan kapan (usia) orang umumnya meninggal. Hasil kompilasi statistika ini akan menjadi tabel mortalita yang menggambarkan laju kematian setiap usia. Menurut Futami (1993:31-69), penggunaan tingkat mortalita yang didasarkan oleh tabel kehidupan disebut perkiraan tingkat mortalita. Tabel kehidupan dapat berupa tabel penduduk atau tabel pengalaman. Tabel penduduk diperoleh dari observasi mengenai mati atau hidup seluruh penduduk dalam periode tertentu, sedangkan tabel pengalaman diperoleh dari data pemegang polis seluruh perusahaan asuransi jiwa dalam periode tertentu.
 
