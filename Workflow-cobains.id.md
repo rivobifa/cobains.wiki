@@ -64,53 +64,55 @@ Anuitas yang digunakan adalah _Temporary Life Annuity_ karena memiliki kebebasan
 
 Untuk membedakan periode cicilan dan periode pertanggungan maka notasi periode cicilan akan diubah menjadi ![f22] dan periode pertanggungan tetap dengan notasi ![f23]. Jika user menginginkn periode cicilan yang nilainya sama dengan periode pertanggungan maka dapat membuat persamaan ![f24].
 
-### Menghitung _Single Pure Rate_
+### Menghitung _Rate_
 
-_Single Pure Rate_ diperoleh dari _Actuarial Present Value_ yaitu pembayaran premi sekaligus.
+* **_Pure Endowment_**
 
-* **_Single Pure Rate_ dari _Pure Endowment_** <br /><br /> ![f25]
+  * _Single Pure Rate_ <br /><br /> ![f25]
 
-* **_Single Pure Rate_ dari _Term Life Insurance_**
+  * _Annual Pure Rate_ <br /><br /> ![f32]
 
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f26]
+* **_Term Life Insurance_**
 
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f27]
+  * _Single Pure Rate_
 
-* **_Single Pure Rate_ dari _Whole Life Insurance_**
+    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f26]
 
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f28]
+    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f27]
 
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f29]
+  * _Annual Pure Rate_
 
-* **_Single Pure Rate_ dari _Endowment Insurance_**
+    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f33]
 
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f30]
+    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f34]
 
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f31]
+* **_Whole Life Insurance_**
 
-### Menghitung _Annual Pure Rate_
+  * _Single Pure Rate_
 
-_Annual Pure Rate_ adalah _rate_ untuk pembayaran premi yang dilakukan dengan cicilan tiap tahunnya.
+    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f28]
 
-* **_Annual Pure Rate_ dari _Pure Endowment_** <br /><br /> ![f32]
+    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f29]
 
-* **_Annual Pure Rate_ dari _Term Life Insurance_**
-
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f33]
-
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f34]
-
-* **_Annual Pure Rate_ dari _Whole Life Insurance_**
+  * _Annual Pure Rate_
 
   * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f35]
 
   * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f36]
 
-* **_Annual Pure Rate_ dari _Endowment Insurance_**
+* **_Endowment Insurance_**
 
-  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f37]
+  * _Single Pure Rate_
 
-  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f38]
+    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f30]
+
+    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f31]
+
+  * _Annual Pure Rate_
+
+    * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_ <br /><br /> ![f37]
+
+    * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_ <br /><br /> ![f38]
 
 ## 9. Menampilkan _Output_
 
