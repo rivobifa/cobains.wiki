@@ -6,6 +6,126 @@ Berikut merupakan gambaran dari alur kerja sistem aplikasi _website_ [cobains.id
 
 (_Open new tab_ untuk melihat gambar lebih detail).
 
+Berikut merupakan penjelasan dari langkah-langkah pada gambar atau workflow tersebut.
+
+## 1. Mendapatkan Input dari _User_
+
+Terdapat dua input yang akan ditangkap sistem. Input tersebut dijelaskan di bagian [_User Input_](https://github.com/anotherbeef/cobains/wiki/Workflow-cobains.id#user-input).
+
+## 2. Menghitung Faktor Diskonto
+
+[Faktor diskonto (![f1])](https://github.com/anotherbeef/cobains/wiki/Tingkat-Bunga#faktor-diskonto) digunakan untuk menghitung nilai sekarang dari suatu pembayaran. Formula yang digunakan adalah
+
+![f2]
+
+## 3. Menganalisa Nilai Tabel Mortalita
+
+Nilai dari [Tabel mortalita](https://github.com/anotherbeef/cobains/wiki/Fungsi-Survival,-Tabel-Mortalita,-dan-Probabilitas#tabel-mortalita) yaitu ![f3], ![f4], ![f5], dan ![f6] diperoleh dengan formula
+
+![f3] = berdasarkan pengamatan/ Tabel Mortalita
+
+![f7]
+
+![f8]
+
+![f9]
+
+## 4-5. Menganalisa dan Melakukan Tabulasi Komutasi
+
+[Komutasi](https://github.com/anotherbeef/cobains/wiki/Komutasi) digunakan untuk menyederhanakan perhitungan dengan notasi yang digunakan adalah ![f10], ![f11], ![f12], dan ![f13] . Formula yang digunakan adalah
+
+![f14]
+
+![f15]
+
+![f16]
+
+![f17]
+
+## 6. Melakukan _Index and Match_
+
+Mengidentifikasi nilai input, kemudian mencocokan dengan _database_ yang ada. Jika kesesuaian data bernilai benar, proses dapat dilanjutkan ke tahap berikutnya. Jika salah, proses akan mencari kesesuaian data hingga bernilai benar.
+
+## 7. Menghitung _Force of Interest_
+
+[Force of Interest (![f18])](https://github.com/anotherbeef/cobains/wiki/Tingkat-Bunga#force-of-interest) digunakan untuk mendapatkan _pure rate_ yang pembayaran manfaatnya segera saat kematian terjadi _(the moment of death)_. Formula yang digunakan adalah
+
+![f19]
+
+## 8. Menghitung _Pure Rate_
+
+### Menghitung Anuitas
+
+Anuitas yang digunakan adalah _Temporary Life Annuity_ karena memiliki kebebasan dalam menginput periode. Jenis anuitas yang menjadi fokus _default_ adalah Annuity Due karena pembayaran premi asuransi dilakukan di awal periode. Namun, _user_ tetap dapat mengubahnya pada _advance input mode_. Anuitas diperoleh dengan formula:
+
+* _Temporary Life Annuity Due_ <br /><br /> ![f20]
+
+* _Temporary Life Annuity (Ordinary)_ <br /><br /> ![f21]
+
+Untuk membedakan periode cicilan dan periode pertanggungan maka notasi periode cicilan akan diubah menjadi ![f22] dan periode pertanggungan tetap dengan notasi ![f23]. Jika user menginginkn periode cicilan yang nilainya sama dengan periode pertanggungan maka dapat membuat persamaan ![f24].
+
+### Menghitung _Single Pure Rate_
+
+_Single Pure Rate_ diperoleh dari _Actuarial Present Value yaitu pembayaran premi sekaligus.
+
+* _Single Pure Rate_ dari _Pure Endowment_
+
+* _Single Pure Rate_ dari _Term Life Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+* _Single Pure Rate_ dari _Whole Life Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+* _Single Pure Rate_ dari _Endowment Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+### Menghitung _Annual Pure Rate_
+
+_Annual Pure Rate_ adalah _rate_ untuk pembayaran premi yang dilakukan dengan cicilan tiap tahunnya.
+
+* _Annual Pure Rate_ dari _Pure Endowment_
+
+* _Annual Pure Rate_ dari _Term Life Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+* _Annual Pure Rate_ dari _Whole Life Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+* _Annual Pure Rate_ dari _Endowment Insurance_
+
+  * Pembayaran manfaat pada akhir tahun kematian _(the end of the year of death)_
+
+  * Pembayaran manfaat segera saat kematian terjadi _(the moment of death)_
+
+## 9. Menampilkan _Output_
+
+### Mendapatkan Premi Neto
+
+1. Premi tunggal neto <br /><br /> ![f101]
+
+2. Premi tahunan neto <br /><br /> ![f102]
+
+### Mendapatkan Jumlah Manfaat
+
+1. Jumlah manfaat berdasarkan premi tunggal neto <br /><br /> ![f103]
+
+2. Jumlah manfaat berdasarkan premi tahunan neto <br /><br /> ![f104]
+
 # _User Input_
 
 _User input_ akan dibagi menjadi dua, yaitu:
@@ -36,3 +156,35 @@ Berikut merupakan tabel dari kriteria input.
 # Daftar Pustaka
 
 [1] [cobains.id | insurance tools and literature](https://cobains.id)
+
+
+[f1]: https://latex.codecogs.com/svg.image?v
+[f2]: https://latex.codecogs.com/svg.image?v=\frac{1}{1&plus;i}&space;
+[f3]: https://latex.codecogs.com/svg.image?q_x
+[f4]: https://latex.codecogs.com/svg.image?p_x
+[f5]: https://latex.codecogs.com/svg.image?l_x
+[f6]: https://latex.codecogs.com/svg.image?d_x
+[f7]: https://latex.codecogs.com/svg.image?p_x=1-q_x
+[f8]: https://latex.codecogs.com/svg.image?l_x=l_{x-1}-d_{x-1}
+[f9]: https://latex.codecogs.com/svg.image?d_x=l_xq_x
+[f10]: https://latex.codecogs.com/svg.image?D_x
+[f11]: https://latex.codecogs.com/svg.image?N_x
+[f12]: https://latex.codecogs.com/svg.image?C_x
+[f13]: https://latex.codecogs.com/svg.image?M_x
+[f14]: https://latex.codecogs.com/svg.image?D_x=v^xl_x
+[f15]: https://latex.codecogs.com/svg.image?N_x=\sum_{t=0}^{w-x-1}D_x&plus;t
+[f16]: https://latex.codecogs.com/svg.image?C_x=v^{x&plus;1}d_x
+[f17]: https://latex.codecogs.com/svg.image?M_x=\sum_{t=0}^{\infty}C_{x&plus;t}
+[f18]: https://latex.codecogs.com/svg.image?\delta
+[f19]: https://latex.codecogs.com/svg.image?\delta=\ln(1&plus;i)
+[f20]: https://latex.codecogs.com/svg.image?\ddot{a}_{x:\overline{n|}}=\frac{N_x-N_{x&plus;n}}{D_x}
+[f21]: https://latex.codecogs.com/svg.image?a_{x:\overline{n|}}=\frac{N_{x&plus;1}-N_{x&plus;1&plus;n}}{D_x}
+[f22]: https://latex.codecogs.com/svg.image?m
+[f23]: https://latex.codecogs.com/svg.image?n
+[f24]: https://latex.codecogs.com/svg.image?m=n
+
+
+[f101]: https://latex.codecogs.com/svg.image?\textup{Net&space;Single&space;Premium}&space;=&space;\textup{Benefit}&space;\times&space;\textup{Single&space;Pure&space;Rate}
+[f102]: https://latex.codecogs.com/svg.image?\textup{Net&space;Annual&space;Premium}&space;=&space;\textup{Benefit}&space;\times&space;\textup{Annual&space;Pure&space;Rate}
+[f103]: https://latex.codecogs.com/svg.image?\textup{Benefit}&space;=&space;\frac{\textup{Net&space;Single&space;Premium}}{\textup{Single&space;Pure&space;Rate}}
+[f104]: https://latex.codecogs.com/svg.image?\textup{Benefit}&space;=&space;\frac{\textup{Net&space;Annual&space;Premium}}{\textup{Annual&space;Pure&space;Rate}}
