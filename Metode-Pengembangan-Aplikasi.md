@@ -40,7 +40,7 @@ Uji coba dibagi menjadi tiga tahap. Tahapan tersebut adalah membuat batasan dala
 | --- | ---                      | ---         |
 | 1.  | Jenis kelamin            | Laki-laki   |
 | 2.  | Usia                     | 25 tahun |
-| 3.  | Jenis produk             | _a) Pure endowment_ <br /> _b) Term Life Insurance_ <br /> _c) Whole Life Insurance_ <br /> _d) Endowment Insurance_ |
+| 3.  | Jenis produk             | a) _Pure endowment_ <br /> b) _Term Life Insurance_ <br /> c) _Whole Life Insurance_ <br /> d) _Endowment Insurance_ |
 | 4.  | Periode pertanggungan    | 10 tahun |
 | 5.  | Waktu pembayaran manfaat | _The moment of death_ |
 | 6.  | Jenis perhitungan        | Hitung jumlah manfaat |
